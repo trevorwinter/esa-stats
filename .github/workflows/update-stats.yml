@@ -1,0 +1,57 @@
+name: Update MAL stats banner
+
+on:
+  schedule:
+    - cron: "17 11 * * *"   # every day around 5:17 am Central
+  workflow_dispatch:         # lets you run it by hand from the Actions tab
+  push:
+    paths:
+      - "art/**"
+      - "make_stats.py"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow and font
+        run: |
+          pip install pillow
+          mkdir -p fonts
+          curl -sL -o fonts/RobotoSlab.ttf "https://raw.githubusercontent.com/google/fonts/main/apache/robotoslab/RobotoSlab%5Bwght%5D.ttf"
+
+      - name: Draw header and background art (only when missing or the art changed)
+        run: |
+          if [ ! -f header.png ] || [ ! -f bg.png ] || git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q '^art/'; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq fonts-noto-cjk
+            CHROME=$(command -v google-chrome || command -v chromium || command -v chromium-browser)
+            "$CHROME" --headless=new --no-sandbox --disable-gpu --hide-scrollbars --allow-file-access-from-files \
+              --force-device-scale-factor=1 --window-size=1800,600 --screenshot="$PWD/header.png" "file://$PWD/art/header.html"
+            "$CHROME" --headless=new --no-sandbox --disable-gpu --hide-scrollbars --allow-file-access-from-files \
+              --force-device-scale-factor=1 --window-size=1800,660 --screenshot="$PWD/bg.png" "file://$PWD/art/bg.html"
+            python -c "from PIL import Image; Image.open('header.png').convert('RGB').resize((1200,400), Image.LANCZOS).save('header.png', optimize=True)"
+          fi
+
+      - name: Build stats.png
+        run: python make_stats.py
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "stats-bot"
+          git config user.email "stats-bot@users.noreply.github.com"
+          git add header.png bg.png stats.png
+          if git diff --cached --quiet; then
+            echo "No change."
+          else
+            git commit -m "Update stats banner"
+            git push
+          fi
