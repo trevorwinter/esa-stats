@@ -26,11 +26,14 @@ TRACKED = [
 ]
 WATCHED_STATUSES = {2}    # 1 Watching, 2 Completed, 3 On-Hold, 4 Dropped, 6 Plan to Watch
 TITLE = "Every Sports Anime Tracker"
-WIDTH, HEIGHT = 900, 330
+WIDTH, HEIGHT = 900, 392
 NAVY = (12, 32, 62)
 ACCENT = (255, 255, 255)
 BAR_BG = (255, 255, 255, 60)
 TIMEZONE = "America/Chicago"
+# "Last completed" line: newest Completed entry in this genre, skipping these genres
+LAST_GENRE = 30           # Sports
+LAST_SKIP_GENRES = {12}   # Hentai
 # How much navy to blend over bg.jpg/bg.png (0 = none, use for pre-designed art; ~0.6 for photos)
 BG_WASH = 0.0
 # ------------------------------
@@ -115,7 +118,28 @@ def background():
     return Image.new("RGB", (WIDTH, HEIGHT), NAVY)
 
 
-def draw_banner(rows, out_path):
+def last_completed(items):
+    def has(e, gid):
+        return any(g.get("id") == gid for g in (e.get("genres") or []))
+
+    def finish_key(e):
+        # MAL gives finish dates as MM-DD-YY; ties go to the most recently edited entry
+        m = re.match(r"(\d{2})-(\d{2})-(\d{2})$", e.get("finish_date_string") or "")
+        date = (2000 + int(m.group(3)), int(m.group(1)), int(m.group(2))) if m else (0, 0, 0)
+        return (date, e.get("updated_at") or 0)
+
+    pool = [e for e in items
+            if e.get("status") == 2 and has(e, LAST_GENRE)
+            and not any(has(e, g) for g in LAST_SKIP_GENRES)]
+    if not pool:
+        return None
+    e = max(pool, key=finish_key)
+    (y, mo, _d), _ = finish_key(e)
+    when = f" ({datetime.date(y, mo, 1).strftime('%B %Y')})" if y else ""
+    return f"{e.get('anime_title')}{when}"
+
+
+def draw_banner(rows, out_path, last=None):
     img = background().convert("RGBA")
     layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
@@ -146,6 +170,20 @@ def draw_banner(rows, out_path):
         fill_w = max(12, (bar_x1 - bar_x0) * min(pct, 100) / 100)
         d.rounded_rectangle((bar_x0, by, bar_x0 + fill_w, by + 12), radius=6, fill=color)
 
+    if last:
+        ly = top + len(rows) * row_h + 4
+        d.line((pad, ly, WIDTH - pad, ly), fill=(255, 255, 255, 90), width=1)
+        lab = "Last Sports Anime Completed  "
+        d.text((pad, ly + 16), lab, font=label_f, fill=(255, 255, 255, 200))
+        lx = pad + d.textlength(lab, font=label_f)
+        title_f = num_f
+        # shrink long titles so they fit on one line
+        size = 19
+        while d.textlength(last, font=title_f) > WIDTH - pad - lx and size > 12:
+            size -= 1
+            title_f = font(size, "Bold")
+        d.text((lx, ly + 16 + (19 - size) // 2), last, font=title_f, fill=ACCENT)
+
     Image.alpha_composite(img, layer).convert("RGB").save(out_path, optimize=True)
 
 
@@ -162,7 +200,9 @@ def main():
         )
         rows.append((label, watched, totals[gid], color))
         print(f"{label}: {watched}/{totals[gid]} ({watched / totals[gid] * 100:.2f}%)")
-    draw_banner(rows, os.path.join(HERE, "stats.png"))
+    last = last_completed(items)
+    print(f"Last completed: {last}")
+    draw_banner(rows, os.path.join(HERE, "stats.png"), last)
 
 
 if __name__ == "__main__":
