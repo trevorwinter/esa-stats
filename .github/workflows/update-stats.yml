@@ -8,15 +8,19 @@ on:
     paths:
       - "art/**"
       - "make_stats.py"
+      - ".github/workflows/update-stats.yml"
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2   # lets the art step see what the last commit changed
 
       - uses: actions/setup-python@v5
         with:
@@ -41,17 +45,26 @@ jobs:
             python -c "from PIL import Image; Image.open('header.png').convert('RGB').resize((1200,400), Image.LANCZOS).save('header.png', optimize=True)"
           fi
 
-      - name: Build stats.png
+      - name: Build stats.png and check for genre and tag changes
         run: python make_stats.py
 
       - name: Commit if anything changed
         run: |
           git config user.name "stats-bot"
           git config user.email "stats-bot@users.noreply.github.com"
-          git add header.png bg.png stats.png
+          git add header.png bg.png stats.png state/sports_state.json
           if git diff --cached --quiet; then
             echo "No change."
           else
             git commit -m "Update stats banner"
             git push
           fi
+
+      - name: Open an issue (GitHub emails you) if MAL genres or your tags changed
+        if: hashFiles('alert.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "$(head -n 1 alert.md)" \
+            --body "$(tail -n +2 alert.md)"
