@@ -187,9 +187,15 @@ def draw_banner(rows, out_path, last=None):
     Image.alpha_composite(img, layer).convert("RGB").save(out_path, optimize=True)
 
 
+# One file holds the snapshot for every tracked genre (the name is from when it only tracked Sports).
 STATE_PATH = os.path.join(HERE, "state", "sports_state.json")
 ALERT_PATH = os.path.join(HERE, "alert.md")
-SPORTS_TAG = "sports"
+# (name used in alerts, MAL genre id, your list tag for it)
+WATCHED_GENRES = [
+    ("Sports", 30, "sports"),
+    ("Yaoi", 28, "bl"),
+    ("Yuri", 26, "gl"),
+]
 
 
 def mal_link(aid, title):
@@ -197,88 +203,101 @@ def mal_link(aid, title):
 
 
 def check_changes(items):
-    """Compare Completed entries with yesterday's snapshot and write alert.md if anything changed.
+    """Compare Completed entries with the last snapshot and write alert.md if anything changed.
 
-    Alerts:
-      1. A completed anime was removed from MAL's Sports genre.
-      2. A completed anime was added to MAL's Sports genre.
-      3. Your Sports tag and MAL's Sports genre disagree on a completed anime
+    For each genre in WATCHED_GENRES:
+      1. A completed anime was removed from that MAL genre.
+      2. A completed anime was added to that MAL genre.
+      3. Your tag and MAL's genre disagree on a completed anime
          (only flagged when it first happens, not every day).
     """
-    now = {}
-    for e in items:
-        if e.get("status") != 2:
-            continue
-        tags = [t.strip().lower() for t in (e.get("tags") or "").split(",")]
-        now[str(e["anime_id"])] = {
-            "title": e.get("anime_title"),
-            "genre": any(g.get("id") == LAST_GENRE for g in (e.get("genres") or [])),
-            "tagged": SPORTS_TAG in tags,
-        }
-
-    first_run = not os.path.exists(STATE_PATH)
-    before = {}
-    if not first_run:
+    saved = {}
+    if os.path.exists(STATE_PATH):
         with open(STATE_PATH, encoding="utf-8") as f:
-            before = json.load(f)
+            saved = json.load(f)
+        if "genres" not in saved:          # old Sports-only snapshot
+            saved = {"genres": {"Sports": saved}}
+    saved = saved.get("genres", {})
 
-    removed, added, mismatched = [], [], []
-    for aid, cur in sorted(now.items(), key=lambda kv: (kv[1]["title"] or "").lower()):
-        old = before.get(aid)
-        if old is not None:
-            if old["genre"] and not cur["genre"]:
-                removed.append((aid, cur))
-            elif not old["genre"] and cur["genre"]:
-                added.append((aid, cur))
-        was_mismatched = old is not None and old["genre"] != old["tagged"]
-        flipped = old is not None and old["genre"] != cur["genre"]  # already listed above
-        if cur["genre"] != cur["tagged"] and not was_mismatched and not flipped:
-            mismatched.append((aid, cur))
+    completed = [e for e in items if e.get("status") == 2]
+    new_state, sections, parts = {}, [], []
+
+    for name, gid, tag in WATCHED_GENRES:
+        now = {}
+        for e in completed:
+            tags = [t.strip().lower() for t in (e.get("tags") or "").split(",")]
+            now[str(e["anime_id"])] = {
+                "title": e.get("anime_title"),
+                "genre": any(g.get("id") == gid for g in (e.get("genres") or [])),
+                "tagged": tag in tags,
+            }
+        new_state[name] = now
+        first_run = name not in saved
+        before = saved.get(name, {})
+
+        removed, added, mismatched = [], [], []
+        for aid, cur in sorted(now.items(), key=lambda kv: (kv[1]["title"] or "").lower()):
+            old = before.get(aid)
+            if old is not None:
+                if old["genre"] and not cur["genre"]:
+                    removed.append((aid, cur))
+                elif not old["genre"] and cur["genre"]:
+                    added.append((aid, cur))
+            was_mismatched = old is not None and old["genre"] != old["tagged"]
+            flipped = old is not None and old["genre"] != cur["genre"]  # already listed above
+            if cur["genre"] != cur["tagged"] and not was_mismatched and not flipped:
+                mismatched.append((aid, cur))
+
+        if not (removed or added or mismatched):
+            continue
+
+        tag_label = tag.upper() if len(tag) <= 3 else tag.title()
+        lines = [f"# {name}"]
+        if first_run:
+            lines.append(f"First check for {name}, so the tag list covers everything that disagrees today. "
+                         "From now on you'll only hear about new changes.\n")
+        if removed:
+            lines.append(f"## Removed from {name} on MAL ({len(removed)})")
+            lines.append(f"These completed anime are no longer listed as {name}, so they dropped out of your count.\n")
+            lines += [f"- {mal_link(a, c['title'])}" for a, c in removed]
+            lines.append("")
+        if added:
+            lines.append(f"## Added to {name} on MAL ({len(added)})")
+            lines.append(f"These completed anime are now listed as {name}, so they were added to your count.\n")
+            lines += [f"- {mal_link(a, c['title'])}" for a, c in added]
+            lines.append("")
+        if mismatched:
+            untagged = [(a, c) for a, c in mismatched if c["genre"] and not c["tagged"]]
+            extra = [(a, c) for a, c in mismatched if c["tagged"] and not c["genre"]]
+            lines.append(f"## {tag_label} tag and {name} genre disagree ({len(mismatched)})")
+            if untagged:
+                lines.append(f"\nMAL lists these as {name}, but they don't have your {tag_label} tag:\n")
+                lines += [f"- {mal_link(a, c['title'])}" for a, c in untagged]
+            if extra:
+                lines.append(f"\nThese have your {tag_label} tag, but MAL doesn't list them as {name}:\n")
+                lines += [f"- {mal_link(a, c['title'])}" for a, c in extra]
+            lines.append("")
+        sections.append("\n".join(lines))
+
+        bits = []
+        if removed:
+            bits.append(f"{len(removed)} removed")
+        if added:
+            bits.append(f"{len(added)} added")
+        if mismatched:
+            bits.append(f"{len(mismatched)} tag mismatch" + ("es" if len(mismatched) != 1 else ""))
+        parts.append(f"{name} ({', '.join(bits)})")
 
     os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
     with open(STATE_PATH, "w", encoding="utf-8") as f:
-        json.dump(now, f, indent=1, sort_keys=True, ensure_ascii=False)
+        json.dump({"genres": new_state}, f, indent=1, sort_keys=True, ensure_ascii=False)
 
-    if not (removed or added or mismatched):
+    if not sections:
         print("No genre or tag changes.")
         return
-
-    lines = []
-    if first_run:
-        lines.append("This is the first check, so the tag list below covers everything that disagrees today. "
-                     "From now on you'll only hear about new changes.\n")
-    if removed:
-        lines.append(f"## Removed from Sports on MAL ({len(removed)})")
-        lines.append("These completed anime are no longer listed as Sports, so they dropped out of your count.\n")
-        lines += [f"- {mal_link(a, c['title'])}" for a, c in removed]
-        lines.append("")
-    if added:
-        lines.append(f"## Added to Sports on MAL ({len(added)})")
-        lines.append("These completed anime are now listed as Sports, so they were added to your count.\n")
-        lines += [f"- {mal_link(a, c['title'])}" for a, c in added]
-        lines.append("")
-    if mismatched:
-        untagged = [(a, c) for a, c in mismatched if c["genre"] and not c["tagged"]]
-        extra = [(a, c) for a, c in mismatched if c["tagged"] and not c["genre"]]
-        lines.append(f"## Tag and genre disagree ({len(mismatched)})")
-        if untagged:
-            lines.append("\nMAL lists these as Sports, but they don't have your Sports tag:\n")
-            lines += [f"- {mal_link(a, c['title'])}" for a, c in untagged]
-        if extra:
-            lines.append("\nThese have your Sports tag, but MAL doesn't list them as Sports:\n")
-            lines += [f"- {mal_link(a, c['title'])}" for a, c in extra]
-        lines.append("")
-
-    parts = []
-    if removed:
-        parts.append(f"{len(removed)} removed from Sports")
-    if added:
-        parts.append(f"{len(added)} added to Sports")
-    if mismatched:
-        parts.append(f"{len(mismatched)} tag mismatch" + ("es" if len(mismatched) != 1 else ""))
-    title = "MAL change: " + ", ".join(parts)
+    title = "MAL change: " + "; ".join(parts)
     with open(ALERT_PATH, "w", encoding="utf-8") as f:
-        f.write(title + "\n" + "\n".join(lines))
+        f.write(title + "\n" + "\n".join(sections))
     print(title)
 
 
