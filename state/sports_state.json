@@ -1,1972 +1,5920 @@
 {
- "10110": {
-  "genre": false,
-  "tagged": false,
-  "title": "Mayo Chiki!"
- },
- "10360": {
-  "genre": true,
-  "tagged": true,
-  "title": "Kinniku Banzuke: Kongou-kun no Daibouken!"
- },
- "10800": {
-  "genre": true,
-  "tagged": true,
-  "title": "Chihayafuru"
- },
- "10886": {
-  "genre": true,
-  "tagged": true,
-  "title": "Nurarihyon no Mago: Gekitou Dai Futsal Taikai! Nuragumi W Cup!!"
- },
- "11061": {
-  "genre": false,
-  "tagged": false,
-  "title": "Hunter x Hunter (2011)"
- },
- "11111": {
-  "genre": false,
-  "tagged": false,
-  "title": "Another"
- },
- "11355": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kono Danshi, Uchuujin to Tatakaemasu."
- },
- "11689": {
-  "genre": true,
-  "tagged": true,
-  "title": "CCW: Crazy Clay Wrestling"
- },
- "11763": {
-  "genre": true,
-  "tagged": true,
-  "title": "Sekai de Ichiban Tsuyoku Naritai!"
- },
- "11771": {
-  "genre": true,
-  "tagged": true,
-  "title": "Kuroko no Basket"
- },
- "1185": {
-  "genre": true,
-  "tagged": true,
-  "title": "Battle Athletess Daiundoukai"
- },
- "1186": {
-  "genre": true,
-  "tagged": true,
-  "title": "Battle Athletess Daiundoukai (TV)"
- },
- "1210": {
-  "genre": false,
-  "tagged": false,
-  "title": "NHK ni Youkoso!"
- },
- "12531": {
-  "genre": false,
-  "tagged": false,
-  "title": "Sakamichi no Apollon"
- },
- "135": {
-  "genre": false,
-  "tagged": false,
-  "title": "Hikaru no Go"
- },
- "1351": {
-  "genre": false,
-  "tagged": false,
-  "title": "Angel Cop"
- },
- "1409": {
-  "genre": true,
-  "tagged": true,
-  "title": "IGPX: Immortal Grand Prix"
- },
- "14397": {
-  "genre": true,
-  "tagged": true,
-  "title": "Chihayafuru 2"
- },
- "14741": {
-  "genre": false,
-  "tagged": false,
-  "title": "Chuunibyou demo Koi ga Shitai!"
- },
- "14753": {
-  "genre": false,
-  "tagged": false,
-  "title": "Hori-san to Miyamura-kun"
- },
- "14813": {
-  "genre": false,
-  "tagged": false,
-  "title": "Yahari Ore no Seishun Love Comedy wa Machigatteiru."
- },
- "15125": {
-  "genre": true,
-  "tagged": true,
-  "title": "Teekyuu"
- },
- "15439": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kono Danshi, Ningyo Hiroimashita."
- },
- "15487": {
-  "genre": true,
-  "tagged": true,
-  "title": "Kuroko no Basket NG-shuu"
- },
- "1596": {
-  "genre": true,
-  "tagged": true,
-  "title": "Arcade Gamer Fubuki"
- },
- "15977": {
-  "genre": true,
-  "tagged": true,
-  "title": "Winner"
- },
- "16149": {
-  "genre": true,
-  "tagged": true,
-  "title": "Kick-Heart"
- },
- "1639": {
-  "genre": false,
-  "tagged": false,
-  "title": "Boku no Pico"
- },
- "16572": {
-  "genre": true,
-  "tagged": true,
-  "title": "Dokgotak: Taeyang-eul Hyanghae Deonjyeola"
- },
- "1689": {
-  "genre": false,
-  "tagged": false,
-  "title": "Byousoku 5 Centimeter"
- },
- "16916": {
-  "genre": true,
-  "tagged": true,
-  "title": "Kuroko no Basket: Tip Off"
- },
- "17819": {
-  "genre": true,
-  "tagged": true,
-  "title": "Kyoto Animation: Suiei-hen"
- },
- "18179": {
-  "genre": true,
-  "tagged": true,
-  "title": "Yowamushi Pedal"
- },
- "1842": {
-  "genre": true,
-  "tagged": true,
-  "title": "Major S3"
- },
- "18443": {
-  "genre": true,
-  "tagged": true,
-  "title": "Field ni Soyogu Kaze"
- },
- "18507": {
-  "genre": true,
-  "tagged": true,
-  "title": "Free!"
- },
- "1859": {
-  "genre": true,
-  "tagged": true,
-  "title": "Grappler Baki"
- },
- "18745": {
-  "genre": false,
-  "tagged": false,
-  "title": "Chihayafuru 2: Waga Miyo ni Furu Nagame Shima ni"
- },
- "199": {
-  "genre": false,
-  "tagged": false,
-  "title": "Sen to Chihiro no Kamikakushi"
- },
- "20159": {
-  "genre": false,
-  "tagged": false,
-  "title": "Pokemon: The Origin"
- },
- "2034": {
-  "genre": false,
-  "tagged": false,
-  "title": "Lovely★Complex"
- },
- "20583": {
-  "genre": true,
-  "tagged": true,
-  "title": "Haikyuu!!"
- },
- "21009": {
-  "genre": true,
-  "tagged": true,
-  "title": "Sekai de Ichiban Tsuyoku Naritai! Specials"
- },
- "21105": {
-  "genre": false,
-  "tagged": false,
-  "title": "Love Stage!!"
- },
- "21325": {
-  "genre": false,
-  "tagged": false,
-  "title": "Pupipo!"
- },
- "2159": {
-  "genre": true,
-  "tagged": true,
-  "title": "Ookiku Furikabutte"
- },
- "2183": {
-  "genre": true,
-  "tagged": true,
-  "title": "Ayane-chan High Kick!"
- },
- "22135": {
-  "genre": true,
-  "tagged": true,
-  "title": "Ping Pong the Animation"
- },
- "22205": {
-  "genre": true,
-  "tagged": true,
-  "title": "Shounen Sunday CM: Be Blues! Ao ni Nare"
- },
- "22265": {
-  "genre": true,
-  "tagged": true,
-  "title": "Free! Eternal Summer"
- },
- "2236": {
-  "genre": false,
-  "tagged": false,
-  "title": "Toki wo Kakeru Shoujo"
- },
- "22535": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kiseijuu: Sei no Kakuritsu"
- },
- "22605": {
-  "genre": true,
-  "tagged": true,
-  "title": "Kerokero Keroppi no Ganbare! Keroppees"
- },
- "22609": {
-  "genre": true,
-  "tagged": true,
-  "title": "Patty & Jimmy no Kimikoso Superstar"
- },
- "23273": {
-  "genre": false,
-  "tagged": false,
-  "title": "Shigatsu wa Kimi no Uso"
- },
- "23283": {
-  "genre": false,
-  "tagged": false,
-  "title": "Zankyou no Terror"
- },
- "23441": {
-  "genre": false,
-  "tagged": false,
-  "title": "Love Stage!!: Chotto ja Nakutte"
- },
- "23759": {
-  "genre": true,
-  "tagged": true,
-  "title": "Oira no Ski"
- },
- "24237": {
-  "genre": true,
-  "tagged": true,
-  "title": "Surprise 4 U."
- },
- "24277": {
-  "genre": true,
-  "tagged": true,
-  "title": "Yowamushi Pedal: Grande Road"
- },
- "25303": {
-  "genre": true,
-  "tagged": true,
-  "title": "Haikyuu!! Lev Genzan!"
- },
- "26213": {
-  "genre": false,
-  "tagged": false,
-  "title": "Free! Eternal Summer: Kindan no All Hard!"
- },
- "27561": {
-  "genre": true,
-  "tagged": true,
-  "title": "J League wo 100-bai Tanoshiku Miru Houhou!!"
- },
- "27989": {
-  "genre": false,
-  "tagged": false,
-  "title": "Hibike! Euphonium"
- },
- "28035": {
-  "genre": true,
-  "tagged": true,
-  "title": "Kitsune no Home Run Ou"
- },
- "28171": {
-  "genre": false,
-  "tagged": false,
-  "title": "Shokugeki no Souma"
- },
- "28223": {
-  "genre": false,
-  "tagged": false,
-  "title": "Death Parade"
- },
- "288": {
-  "genre": true,
-  "tagged": true,
-  "title": "Bakuten Shoot Beyblade"
- },
- "28851": {
-  "genre": false,
-  "tagged": false,
-  "title": "Koe no Katachi"
- },
- "28891": {
-  "genre": true,
-  "tagged": true,
-  "title": "Haikyuu!! Second Season"
- },
- "29073": {
-  "genre": true,
-  "tagged": true,
-  "title": "Tottori U-turn"
- },
- "29501": {
-  "genre": true,
-  "tagged": true,
-  "title": "Neko no Sakusen"
- },
- "2959": {
-  "genre": false,
-  "tagged": false,
-  "title": "Utsukushiki Sei no Dendoushi Reirei"
- },
- "2966": {
-  "genre": false,
-  "tagged": false,
-  "title": "Ookami to Koushinryou"
- },
- "29755": {
-  "genre": true,
-  "tagged": true,
-  "title": "Haikyuu!! Movie 1: Owari to Hajimari"
- },
- "29803": {
-  "genre": false,
-  "tagged": false,
-  "title": "Overlord"
- },
- "30015": {
-  "genre": false,
-  "tagged": false,
-  "title": "ReLIFE"
- },
- "30346": {
-  "genre": false,
-  "tagged": false,
-  "title": "Doukyuusei"
- },
- "30364": {
-  "genre": true,
-  "tagged": true,
-  "title": "Haikyuu!! Movie 2: Shousha to Haisha"
- },
- "30831": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kono Subarashii Sekai ni Shukufuku wo!"
- },
- "31177": {
-  "genre": true,
-  "tagged": true,
-  "title": "Yakyuubu Aruaru"
- },
- "31327": {
-  "genre": false,
-  "tagged": false,
-  "title": "Shokugeki no Souma OVA"
- },
- "31404": {
-  "genre": false,
-  "tagged": false,
-  "title": "Netoge no Yome wa Onnanoko ja Nai to Omotta?"
- },
- "31465": {
-  "genre": true,
-  "tagged": true,
-  "title": "Pichiko Dakyuubu USA-hen"
- },
- "31693": {
-  "genre": true,
-  "tagged": true,
-  "title": "Ashita Tenki ni Naare Omake"
- },
- "31942": {
-  "genre": true,
-  "tagged": true,
-  "title": "Shooting Hero"
- },
- "32182": {
-  "genre": false,
-  "tagged": false,
-  "title": "Mob Psycho 100"
- },
- "3226": {
-  "genre": true,
-  "tagged": true,
-  "title": "Major S4"
- },
- "32281": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kimi no Na wa."
- },
- "32282": {
-  "genre": false,
-  "tagged": false,
-  "title": "Shokugeki no Souma: Ni no Sara"
- },
- "32324": {
-  "genre": true,
-  "tagged": true,
-  "title": "Shounen Sunday CM: Major 2nd"
- },
- "32483": {
-  "genre": true,
-  "tagged": true,
-  "title": "Cheer Danshi!!"
- },
- "32831": {
-  "genre": true,
-  "tagged": true,
-  "title": "Hungry to Win"
- },
- "32935": {
-  "genre": true,
-  "tagged": true,
-  "title": "Haikyuu!! Karasuno Koukou vs. Shiratorizawa Gakuen Koukou"
- },
- "32947": {
-  "genre": true,
-  "tagged": true,
-  "title": "Battery"
- },
- "32995": {
-  "genre": true,
-  "tagged": true,
-  "title": "Yuri!!! on Ice"
- },
- "33283": {
-  "genre": true,
-  "tagged": true,
-  "title": "Nude Batter Tetsuo"
- },
- "33352": {
-  "genre": false,
-  "tagged": false,
-  "title": "Violet Evergarden"
- },
- "33487": {
-  "genre": false,
-  "tagged": false,
-  "title": "Masamune-kun no Revenge"
- },
- "33533": {
-  "genre": true,
-  "tagged": true,
-  "title": "Tokyo Onlypic"
- },
- "33543": {
-  "genre": true,
-  "tagged": true,
-  "title": "Tanahashi Hiroshi X Mameshiba Pro Wrestling"
- },
- "33544": {
-  "genre": true,
-  "tagged": true,
-  "title": "InaDan Movie x Mameshiba Collab CM"
- },
- "33654": {
-  "genre": false,
-  "tagged": false,
-  "title": "Hitorijime My Hero"
- },
- "33798": {
-  "genre": true,
-  "tagged": true,
-  "title": "Cheer Danshi!! Recap"
- },
- "34239": {
-  "genre": true,
-  "tagged": true,
-  "title": "Mutsugo to Ouma no Monogatari"
- },
- "34280": {
-  "genre": false,
-  "tagged": false,
-  "title": "Gamers!"
- },
- "34382": {
-  "genre": false,
-  "tagged": false,
-  "title": "Citrus"
- },
- "34403": {
-  "genre": false,
-  "tagged": false,
-  "title": "Hajimete no Gal"
- },
- "34443": {
-  "genre": true,
-  "tagged": true,
-  "title": "Baki"
- },
- "34453": {
-  "genre": true,
-  "tagged": true,
-  "title": "Uma Musume: Pretty Derby PV"
- },
- "34480": {
-  "genre": false,
-  "tagged": false,
-  "title": "Shokugeki no Souma: Ni no Sara OVA"
- },
- "34548": {
-  "genre": true,
-  "tagged": true,
-  "title": "Cheer Danshi!! Specials"
- },
- "34599": {
-  "genre": false,
-  "tagged": false,
-  "title": "Made in Abyss"
- },
- "34659": {
-  "genre": false,
-  "tagged": false,
-  "title": "Otokonoko ♂ Delivery"
- },
- "34822": {
-  "genre": false,
-  "tagged": false,
-  "title": "Tsuki ga Kirei"
- },
- "35073": {
-  "genre": false,
-  "tagged": false,
-  "title": "Overlord II"
- },
- "35110": {
-  "genre": true,
-  "tagged": true,
-  "title": "Haikyuu!! Movie 3: Sainou to Sense"
- },
- "35111": {
-  "genre": true,
-  "tagged": true,
-  "title": "Haikyuu!! Movie 4: Concept no Tatakai"
- },
- "35321": {
-  "genre": true,
-  "tagged": true,
-  "title": "Haikyuu!! Tokushuu! Haru-kou Volley ni Kaketa Seishun"
- },
- "35327": {
-  "genre": true,
-  "tagged": true,
-  "title": "Hiyoko no Basket Movie: Last Game 0401"
- },
- "35382": {
-  "genre": true,
-  "tagged": true,
-  "title": "Yuri!!! on Ice: Yuri Plisetsky GPF in Barcelona EX - Welcome to The Madness"
- },
- "35466": {
-  "genre": false,
-  "tagged": false,
-  "title": "ReLIFE: Kanketsu-hen"
- },
- "35507": {
-  "genre": false,
-  "tagged": false,
-  "title": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e"
- },
- "35528": {
-  "genre": true,
-  "tagged": true,
-  "title": "Tteodori Kkachi"
- },
- "35529": {
-  "genre": true,
-  "tagged": true,
-  "title": "Kkachi ae Nalgae"
- },
- "35602": {
-  "genre": false,
-  "tagged": false,
-  "title": "Tsuki ga Kirei: Michinori"
- },
- "35639": {
-  "genre": false,
-  "tagged": false,
-  "title": "Just Because!"
- },
- "35788": {
-  "genre": false,
-  "tagged": false,
-  "title": "Shokugeki no Souma: San no Sara"
- },
- "35790": {
-  "genre": false,
-  "tagged": false,
-  "title": "Tate no Yuusha no Nariagari"
- },
- "35806": {
-  "genre": true,
-  "tagged": true,
-  "title": "Haikyuu!! vs. \"Akaten\""
- },
- "35860": {
-  "genre": false,
-  "tagged": false,
-  "title": "Karakai Jouzu no Takagi-san"
- },
- "359": {
-  "genre": true,
-  "tagged": true,
-  "title": "I'll/CKBC"
- },
- "35912": {
-  "genre": true,
-  "tagged": true,
-  "title": "Qingwa Wangguo"
- },
- "36038": {
-  "genre": false,
-  "tagged": false,
-  "title": "Net-juu no Susume"
- },
- "36062": {
-  "genre": true,
-  "tagged": true,
-  "title": "Soccer"
- },
- "36098": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kimi no Suizou wo Tabetai"
- },
- "36119": {
-  "genre": true,
-  "tagged": true,
-  "title": "Uma no Friends"
- },
- "36214": {
-  "genre": false,
-  "tagged": false,
-  "title": "Asagao to Kase-san."
- },
- "36297": {
-  "genre": true,
-  "tagged": true,
-  "title": "Hachigatsu no Cinderella Nine PV"
- },
- "36539": {
-  "genre": false,
-  "tagged": false,
-  "title": "Tsuki ga Kirei Special"
- },
- "36653": {
-  "genre": true,
-  "tagged": true,
-  "title": "Tsurune: Kazemai Koukou Kyuudou-bu"
- },
- "36704": {
-  "genre": true,
-  "tagged": true,
-  "title": "Free! Dive to the Future"
- },
- "36793": {
-  "genre": false,
-  "tagged": false,
-  "title": "3D Kanojo: Real Girl"
- },
- "36862": {
-  "genre": false,
-  "tagged": false,
-  "title": "Made in Abyss Movie 3: Fukaki Tamashii no Reimei"
- },
- "36949": {
-  "genre": false,
-  "tagged": false,
-  "title": "Shokugeki no Souma: San no Sara - Tootsuki Ressha-hen"
- },
- "36962": {
-  "genre": false,
-  "tagged": false,
-  "title": "Shokugeki no Souma: San no Sara - Kyokuseiryou no Erina"
- },
- "37259": {
-  "genre": true,
-  "tagged": true,
-  "title": "Hanebado!"
- },
- "37358": {
-  "genre": true,
-  "tagged": true,
-  "title": "Boat Race Marugame Image Talent Mimika"
- },
- "37379": {
-  "genre": true,
-  "tagged": true,
-  "title": "Chihayafuru 3"
- },
- "37407": {
-  "genre": false,
-  "tagged": false,
-  "title": "Penguin Highway"
- },
- "37448": {
-  "genre": true,
-  "tagged": true,
-  "title": "Ladyspo"
- },
- "37621": {
-  "genre": false,
-  "tagged": false,
-  "title": "Karakai Jouzu no Takagi-san: Water Slide"
- },
- "37675": {
-  "genre": false,
-  "tagged": false,
-  "title": "Overlord III"
- },
- "37775": {
-  "genre": true,
-  "tagged": true,
-  "title": "Slide"
- },
- "37779": {
-  "genre": false,
-  "tagged": false,
-  "title": "Yakusoku no Neverland"
- },
- "37786": {
-  "genre": false,
-  "tagged": false,
-  "title": "Yagate Kimi ni Naru"
- },
- "37806": {
-  "genre": false,
-  "tagged": false,
-  "title": "Gunjou no Magmell"
- },
- "37965": {
-  "genre": true,
-  "tagged": true,
-  "title": "Kaze ga Tsuyoku Fuiteiru"
- },
- "37972": {
-  "genre": true,
-  "tagged": true,
-  "title": "Hoshiai no Sora"
- },
- "37982": {
-  "genre": false,
-  "tagged": false,
-  "title": "Domestic na Kanojo"
- },
- "37999": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen"
- },
- "38098": {
-  "genre": true,
-  "tagged": true,
-  "title": "Mix: Meisei Story"
- },
- "38217": {
-  "genre": false,
-  "tagged": false,
-  "title": "Wei, Kanjian Erduo La!"
- },
- "38397": {
-  "genre": false,
-  "tagged": false,
-  "title": "Nande Koko ni Sensei ga!?"
- },
- "38529": {
-  "genre": true,
-  "tagged": true,
-  "title": "Rifle Is Beautiful"
- },
- "38554": {
-  "genre": true,
-  "tagged": true,
-  "title": "Aoku Tsuzuku Pass"
- },
- "38691": {
-  "genre": false,
-  "tagged": false,
-  "title": "Dr. Stone"
- },
- "38753": {
-  "genre": false,
-  "tagged": false,
-  "title": "Araburu Kisetsu no Otome-domo yo."
- },
- "3887": {
-  "genre": true,
-  "tagged": true,
-  "title": "Ookiku Furikabutte: Kihon no Kihon"
- },
- "38883": {
-  "genre": true,
-  "tagged": true,
-  "title": "Haikyuu!! To the Top"
- },
- "38921": {
-  "genre": true,
-  "tagged": true,
-  "title": "Tsurune: Kazemai Koukou Kyuudou-bu - Yabai"
- },
- "38992": {
-  "genre": false,
-  "tagged": false,
-  "title": "Rikei ga Koi ni Ochita no de Shoumei shitemita."
- },
- "38993": {
-  "genre": false,
-  "tagged": false,
-  "title": "Karakai Jouzu no Takagi-san 2"
- },
- "390": {
-  "genre": true,
-  "tagged": true,
-  "title": "Suzuka"
- },
- "39014": {
-  "genre": true,
-  "tagged": true,
-  "title": "Free! Movie 3: Road to the World - Yume"
- },
- "39326": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kawaikereba Hentai demo Suki ni Natte Kuremasu ka?"
- },
- "39380": {
-  "genre": false,
-  "tagged": false,
-  "title": "Wei, Kanjian Erduo La! 2"
- },
- "39498": {
-  "genre": true,
-  "tagged": true,
-  "title": "Asobuild Concept Video"
- },
- "39533": {
-  "genre": false,
-  "tagged": false,
-  "title": "Given"
- },
- "39535": {
-  "genre": false,
-  "tagged": false,
-  "title": "Mushoku Tensei: Isekai Ittara Honki Dasu"
- },
- "39545": {
-  "genre": false,
-  "tagged": false,
-  "title": "Fragtime"
- },
- "39566": {
-  "genre": true,
-  "tagged": true,
-  "title": "Ooi no Teiou"
- },
- "39761": {
-  "genre": false,
-  "tagged": false,
-  "title": "Saezuru Tori wa Habatakanai: The Clouds Gather"
- },
- "39790": {
-  "genre": false,
-  "tagged": false,
-  "title": "Adachi to Shimamura"
- },
- "39966": {
-  "genre": true,
-  "tagged": true,
-  "title": "Tamayomi"
- },
- "40128": {
-  "genre": false,
-  "tagged": false,
-  "title": "Arte"
- },
- "40155": {
-  "genre": true,
-  "tagged": true,
-  "title": "Tokyo 2020 Olympics CMs"
- },
- "40262": {
-  "genre": true,
-  "tagged": true,
-  "title": "Haikyuu!! Riku vs. Kuu"
- },
- "40349": {
-  "genre": true,
-  "tagged": true,
-  "title": "Shounen Sunday CM: All-Star Total Appearance"
- },
- "40350": {
-  "genre": true,
-  "tagged": true,
-  "title": "Shounen Sunday CM: Ganba! Fly High"
- },
- "40372": {
-  "genre": true,
-  "tagged": true,
-  "title": "Haikyuu!! (OVA)"
- },
- "40410": {
-  "genre": true,
-  "tagged": true,
-  "title": "Ring no Seraph"
- },
- "40421": {
-  "genre": false,
-  "tagged": false,
-  "title": "Given Movie 1"
- },
- "40491": {
-  "genre": false,
-  "tagged": false,
-  "title": "Gwahoheub"
- },
- "40530": {
-  "genre": false,
-  "tagged": false,
-  "title": "Jaku-Chara Tomozaki-kun"
- },
- "40591": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kaguya-sama wa Kokurasetai? Tensai-tachi no Renai Zunousen"
- },
- "40606": {
-  "genre": true,
-  "tagged": true,
-  "title": "Captain Tsubasa (2018) Special"
- },
- "40615": {
-  "genre": false,
-  "tagged": false,
-  "title": "Umibe no Étranger"
- },
- "40646": {
-  "genre": false,
-  "tagged": false,
-  "title": "Yes ka No ka Hanbun ka"
- },
- "40679": {
-  "genre": true,
-  "tagged": true,
-  "title": "2.43: Seiin Koukou Danshi Volley-bu"
- },
- "40694": {
-  "genre": true,
-  "tagged": true,
-  "title": "Dosukoi!! Tarou"
- },
- "40769": {
-  "genre": true,
-  "tagged": true,
-  "title": "Rifle Is Beautiful: Zenkoku Taikai Is Mokuzen"
- },
- "40776": {
-  "genre": true,
-  "tagged": true,
-  "title": "Haikyuu!! To the Top Part 2"
- },
- "40786": {
-  "genre": true,
-  "tagged": true,
-  "title": "Skate-Leading☆Stars"
- },
- "40832": {
-  "genre": true,
-  "tagged": true,
-  "title": "Mukashi Keibanashi"
- },
- "40839": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kanojo, Okarishimasu"
- },
- "40845": {
-  "genre": false,
-  "tagged": false,
-  "title": "Marudase Kintarou"
- },
- "40852": {
-  "genre": false,
-  "tagged": false,
-  "title": "Dr. Stone: Stone Wars"
- },
- "40904": {
-  "genre": false,
-  "tagged": false,
-  "title": "Bokutachi no Remake"
- },
- "41084": {
-  "genre": false,
-  "tagged": false,
-  "title": "Made in Abyss: Retsujitsu no Ougonkyou"
- },
- "41105": {
-  "genre": true,
-  "tagged": true,
-  "title": "Chihayafuru 3: Ima Hitotabi no"
- },
- "41111": {
-  "genre": true,
-  "tagged": true,
-  "title": "Dennou Senshi Dokan-kun: Champ Dokan"
- },
- "41226": {
-  "genre": false,
-  "tagged": false,
-  "title": "Uzaki-chan wa Asobitai!"
- },
- "41298": {
-  "genre": true,
-  "tagged": true,
-  "title": "Go for 2020"
- },
- "41389": {
-  "genre": false,
-  "tagged": false,
-  "title": "Tonikaku Kawaii"
- },
- "41466": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kyojinzoku no Hanayome"
- },
- "41710": {
-  "genre": false,
-  "tagged": false,
-  "title": "Genjitsu Shugi Yuusha no Oukoku Saikenki"
- },
- "41951": {
-  "genre": true,
-  "tagged": true,
-  "title": "Mukashi Keibanashi 2nd Season"
- },
- "4224": {
-  "genre": false,
-  "tagged": false,
-  "title": "Toradora!"
- },
- "42245": {
-  "genre": true,
-  "tagged": true,
-  "title": "Tiger Mask Pilot Film"
- },
- "42855": {
-  "genre": false,
-  "tagged": false,
-  "title": "Fudanshi Shoukan: Isekai de Shinjuu ni Hameraremashita"
- },
- "42897": {
-  "genre": false,
-  "tagged": false,
-  "title": "Horimiya"
- },
- "431": {
-  "genre": false,
-  "tagged": false,
-  "title": "Howl no Ugoku Shiro"
- },
- "43412": {
-  "genre": true,
-  "tagged": true,
-  "title": "Qiguai de Qiusai"
- },
- "43417": {
-  "genre": true,
-  "tagged": true,
-  "title": "Pocari Sweat Run Carnival 2019"
- },
- "43969": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kanojo mo Kanojo"
- },
- "44055": {
-  "genre": false,
-  "tagged": false,
-  "title": "Sasaki to Miyano"
- },
- "44074": {
-  "genre": false,
-  "tagged": false,
-  "title": "Shiguang Dailiren"
- },
- "44274": {
-  "genre": true,
-  "tagged": true,
-  "title": "Puraore! Pride of Orange"
- },
- "4440": {
-  "genre": true,
-  "tagged": true,
-  "title": "Sugata Sanshirou"
- },
- "44712": {
-  "genre": true,
-  "tagged": true,
-  "title": "Qiudao"
- },
- "44744": {
-  "genre": true,
-  "tagged": true,
-  "title": "Duobiao"
- },
- "44931": {
-  "genre": false,
-  "tagged": false,
-  "title": "Tonikaku Kawaii: SNS"
- },
- "45055": {
-  "genre": false,
-  "tagged": false,
-  "title": "Taishou Otome Otogibanashi"
- },
- "45079": {
-  "genre": true,
-  "tagged": true,
-  "title": "Gui Tu Da Zuozhan"
- },
- "45576": {
-  "genre": false,
-  "tagged": false,
-  "title": "Mushoku Tensei: Isekai Ittara Honki Dasu Part 2"
- },
- "45585": {
-  "genre": true,
-  "tagged": true,
-  "title": "2.43 Mini Anime: Volleyball Kouza"
- },
- "45598": {
-  "genre": false,
-  "tagged": false,
-  "title": "Tonikaku Kawaii: Kaisou"
- },
- "45604": {
-  "genre": false,
-  "tagged": false,
-  "title": "Jaku-Chara Tomozaki-kun Specials"
- },
- "46478": {
-  "genre": true,
-  "tagged": true,
-  "title": "Jisu Shaonian"
- },
- "47104": {
-  "genre": true,
-  "tagged": true,
-  "title": "Jisu Liu Kong Qiu"
- },
- "47591": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kuro Gal ni Natta kara Shinyuu to shitemita."
- },
- "48406": {
-  "genre": true,
-  "tagged": true,
-  "title": "Re-Main"
- },
- "4866": {
-  "genre": false,
-  "tagged": false,
-  "title": "Pico x CoCo x Chico"
- },
- "48736": {
-  "genre": false,
-  "tagged": false,
-  "title": "Sono Bisque Doll wa Koi wo Suru"
- },
- "48895": {
-  "genre": false,
-  "tagged": false,
-  "title": "Overlord IV"
- },
- "49052": {
-  "genre": true,
-  "tagged": true,
-  "title": "Ao Ashi"
- },
- "49053": {
-  "genre": false,
-  "tagged": false,
-  "title": "Given: Uragawa no Sonzai"
- },
- "49059": {
-  "genre": false,
-  "tagged": false,
-  "title": "Unbelievable Space Love"
- },
- "49200": {
-  "genre": false,
-  "tagged": false,
-  "title": "Shiguang Dailiren Fanwai Pian: Biwu Zhaoqin"
- },
- "49202": {
-  "genre": false,
-  "tagged": false,
-  "title": "Semantic Error"
- },
- "49258": {
-  "genre": true,
-  "tagged": true,
-  "title": "Mori no Yakyuudan"
- },
- "49303": {
-  "genre": false,
-  "tagged": false,
-  "title": "Alice to Therese no Maboroshi Koujou"
- },
- "49430": {
-  "genre": false,
-  "tagged": false,
-  "title": "Mignon"
- },
- "49460": {
-  "genre": false,
-  "tagged": false,
-  "title": "Mori no Kuma-san, Toumin-chuu."
- },
- "49470": {
-  "genre": false,
-  "tagged": false,
-  "title": "Mamahaha no Tsurego ga Motokano datta"
- },
- "49581": {
-  "genre": true,
-  "tagged": true,
-  "title": "Natsu ga Hajimaru."
- },
- "49596": {
-  "genre": true,
-  "tagged": true,
-  "title": "Blue Lock"
- },
- "49721": {
-  "genre": false,
-  "tagged": false,
-  "title": "Karakai Jouzu no Takagi-san 3"
- },
- "49722": {
-  "genre": false,
-  "tagged": false,
-  "title": "Karakai Jouzu no Takagi-san Movie"
- },
- "49909": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kotarou wa Hitorigurashi"
- },
- "49969": {
-  "genre": true,
-  "tagged": true,
-  "title": "Tribe Nine"
- },
- "49975": {
-  "genre": true,
-  "tagged": true,
-  "title": "Heroes"
- },
- "50183": {
-  "genre": false,
-  "tagged": false,
-  "title": "Blue Giant"
- },
- "50185": {
-  "genre": true,
-  "tagged": true,
-  "title": "Ryman's Club"
- },
- "50209": {
-  "genre": true,
-  "tagged": true,
-  "title": "Sorairo Utility"
- },
- "5028": {
-  "genre": true,
-  "tagged": true,
-  "title": "Major S5"
- },
- "5029": {
-  "genre": true,
-  "tagged": true,
-  "title": "Major Movie: Yuujou no Winning Shot"
- },
- "50316": {
-  "genre": false,
-  "tagged": false,
-  "title": "Nadame Sukashi Negotiation"
- },
- "50379": {
-  "genre": true,
-  "tagged": true,
-  "title": "Shoot! Goal to the Future"
- },
- "5040": {
-  "genre": true,
-  "tagged": true,
-  "title": "One Outs"
- },
- "50425": {
-  "genre": false,
-  "tagged": false,
-  "title": "Fuufu Ijou, Koibito Miman."
- },
- "50612": {
-  "genre": false,
-  "tagged": false,
-  "title": "Dr. Stone: Ryuusui"
- },
- "50672": {
-  "genre": false,
-  "tagged": false,
-  "title": "Sasaki to Miyano: Koi ni Kizuku Mae no Chotto Shita Hanashi."
- },
- "50796": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kimi wa Houkago Insomnia"
- },
- "5085": {
-  "genre": true,
-  "tagged": true,
-  "title": "Nakedyouth"
- },
- "51179": {
-  "genre": false,
-  "tagged": false,
-  "title": "Mushoku Tensei II: Isekai Ittara Honki Dasu"
- },
- "51403": {
-  "genre": false,
-  "tagged": false,
-  "title": "Renai Flops"
- },
- "51440": {
-  "genre": false,
-  "tagged": false,
-  "title": "Sasaki to Miyano Movie: Sotsugyou-hen"
- },
- "51482": {
-  "genre": true,
-  "tagged": true,
-  "title": "Generic Riot!!"
- },
- "51533": {
-  "genre": false,
-  "tagged": false,
-  "title": "Tonikaku Kawaii: Seifuku"
- },
- "51552": {
-  "genre": false,
-  "tagged": false,
-  "title": "Watashi no Shiawase na Kekkon"
- },
- "51877": {
-  "genre": true,
-  "tagged": true,
-  "title": "Wo Men de Dong Ao"
- },
- "52173": {
-  "genre": false,
-  "tagged": false,
-  "title": "Koori Zokusei Danshi to Cool na Douryou Joshi"
- },
- "52211": {
-  "genre": false,
-  "tagged": false,
-  "title": "Mashle"
- },
- "52299": {
-  "genre": false,
-  "tagged": false,
-  "title": "Ore dake Level Up na Ken"
- },
- "52305": {
-  "genre": false,
-  "tagged": false,
-  "title": "Tomo-chan wa Onnanoko!"
- },
- "52578": {
-  "genre": false,
-  "tagged": false,
-  "title": "Boku no Kokoro no Yabai Yatsu"
- },
- "52615": {
-  "genre": true,
-  "tagged": true,
-  "title": "Shounen Sunday CM: LOVe"
- },
- "52616": {
-  "genre": true,
-  "tagged": true,
-  "title": "Shounen Sunday CM: Major"
- },
- "52618": {
-  "genre": true,
-  "tagged": true,
-  "title": "Shounen Sunday CM: H2"
- },
- "52622": {
-  "genre": true,
-  "tagged": true,
-  "title": "Shounen Sunday CM: Fantasista"
- },
- "52640": {
-  "genre": true,
-  "tagged": true,
-  "title": "Shounen Sunday CM: Dan Doh!!"
- },
- "52641": {
-  "genre": true,
-  "tagged": true,
-  "title": "Shounen Sunday CM: Dan Doh!! Xi"
- },
- "52742": {
-  "genre": true,
-  "tagged": true,
-  "title": "Haikyuu!! Movie: Gomisuteba no Kessen"
- },
- "52753": {
-  "genre": true,
-  "tagged": true,
-  "title": "Faqiu Xian"
- },
- "52771": {
-  "genre": true,
-  "tagged": true,
-  "title": "Benghuai 3rd: Gainian Donghua Duanpian - Dong Zhi Jiyi"
- },
- "52917": {
-  "genre": true,
-  "tagged": true,
-  "title": "Fubiao"
- },
- "53126": {
-  "genre": false,
-  "tagged": false,
-  "title": "Yamada-kun to Lv999 no Koi wo Suru"
- },
- "53379": {
-  "genre": false,
-  "tagged": false,
-  "title": "Uchi no Kaisha no Chiisai Senpai no Hanashi"
- },
- "53670": {
-  "genre": true,
-  "tagged": true,
-  "title": "Blue Archive: Beautiful Day Dreamer"
- },
- "53749": {
-  "genre": true,
-  "tagged": true,
-  "title": "Bokutachi no American Football"
- },
- "5391": {
-  "genre": false,
-  "tagged": false,
-  "title": "Pico to Chico"
- },
- "53923": {
-  "genre": true,
-  "tagged": true,
-  "title": "W Hai feat. Yasunao Yoshida"
- },
- "54004": {
-  "genre": true,
-  "tagged": true,
-  "title": "J Sports ID (Masanobu Hiraoka)"
- },
- "54119": {
-  "genre": true,
-  "tagged": true,
-  "title": "Fighting 32nd Olympic"
- },
- "54275": {
-  "genre": false,
-  "tagged": false,
-  "title": "Temple"
- },
- "54352": {
-  "genre": true,
-  "tagged": true,
-  "title": "Kyou, Watashi no Monogatari ga Hashirimasu."
- },
- "54547": {
-  "genre": true,
-  "tagged": true,
-  "title": "FIFA"
- },
- "54692": {
-  "genre": false,
-  "tagged": false,
-  "title": "Shitasaki kara Koi"
- },
- "54714": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo"
- },
- "54744": {
-  "genre": false,
-  "tagged": false,
-  "title": "Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san"
- },
- "54792": {
-  "genre": false,
-  "tagged": false,
-  "title": "Mask Danshi wa Koishitakunai noni"
- },
- "54838": {
-  "genre": true,
-  "tagged": true,
-  "title": "Ugoku Tabi, Suzushii."
- },
- "54865": {
-  "genre": true,
-  "tagged": true,
-  "title": "Blue Lock vs. U-20 Japan"
- },
- "54866": {
-  "genre": true,
-  "tagged": true,
-  "title": "Blue Lock: Episode Nagi"
- },
- "54928": {
-  "genre": true,
-  "tagged": true,
-  "title": "Tsunotsuno Taisou"
- },
- "55194": {
-  "genre": true,
-  "tagged": true,
-  "title": "Ooi! Tonbo"
- },
- "553": {
-  "genre": false,
-  "tagged": false,
-  "title": "Yami no Matsuei"
- },
- "55318": {
-  "genre": true,
-  "tagged": true,
-  "title": "Medalist"
- },
- "55319": {
-  "genre": true,
-  "tagged": true,
-  "title": "Kyou, Watashi no Monogatari ga Hashirimasu.: Another Side-hen"
- },
- "55531": {
-  "genre": true,
-  "tagged": true,
-  "title": "Bingxue Zhi Yue"
- },
- "55690": {
-  "genre": false,
-  "tagged": false,
-  "title": "Boku no Kokoro no Yabai Yatsu 2nd Season"
- },
- "558": {
-  "genre": true,
-  "tagged": true,
-  "title": "Major S2"
- },
- "55813": {
-  "genre": false,
-  "tagged": false,
-  "title": "Mashle: Shinkakusha Kouho Senbatsu Shiken-hen"
- },
- "55818": {
-  "genre": false,
-  "tagged": false,
-  "title": "Mushoku Tensei II: Isekai Ittara Honki Dasu - Shugo Jutsushi Fitz"
- },
- "55844": {
-  "genre": false,
-  "tagged": false,
-  "title": "Tasogare Out Focus"
- },
- "55866": {
-  "genre": false,
-  "tagged": false,
-  "title": "Yubisaki to Renren"
- },
- "55888": {
-  "genre": false,
-  "tagged": false,
-  "title": "Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2"
- },
- "5589": {
-  "genre": true,
-  "tagged": true,
-  "title": "Offside Girl"
- },
- "55973": {
-  "genre": false,
-  "tagged": false,
-  "title": "30-sai made Doutei dato Mahoutsukai ni Nareru Rashii"
- },
- "56070": {
-  "genre": true,
-  "tagged": true,
-  "title": "Tousan no Sebangou"
- },
- "56106": {
-  "genre": true,
-  "tagged": true,
-  "title": "Bear Bear Bear Kuma Punch!! Daiundoukai-hen"
- },
- "56146": {
-  "genre": false,
-  "tagged": false,
-  "title": "Good Night World"
- },
- "56402": {
-  "genre": false,
-  "tagged": false,
-  "title": "Gwahoheub Special"
- },
- "56451": {
-  "genre": true,
-  "tagged": true,
-  "title": "Nareai Serve"
- },
- "56734": {
-  "genre": false,
-  "tagged": false,
-  "title": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta"
- },
- "5674": {
-  "genre": true,
-  "tagged": true,
-  "title": "Ashita no Yukinojou"
- },
- "57099": {
-  "genre": false,
-  "tagged": false,
-  "title": "Na Nare Hana Nare"
- },
- "57181": {
-  "genre": true,
-  "tagged": true,
-  "title": "Ao no Hako"
- },
- "57487": {
-  "genre": true,
-  "tagged": true,
-  "title": "Rising Impact"
- },
- "578": {
-  "genre": false,
-  "tagged": false,
-  "title": "Hotaru no Haka"
- },
- "57979": {
-  "genre": true,
-  "tagged": true,
-  "title": "Eyeshield 21: 21st Anniversary PV"
- },
- "5812": {
-  "genre": true,
-  "tagged": true,
-  "title": "Doubutsu Sumo Taikai"
- },
- "58125": {
-  "genre": false,
-  "tagged": false,
-  "title": "Look Back"
- },
- "5814": {
-  "genre": true,
-  "tagged": true,
-  "title": "Dankichi-jima no Olympic Taikai"
- },
- "58224": {
-  "genre": false,
-  "tagged": false,
-  "title": "Ore dake Level Up na Ken: How to Get Stronger"
- },
- "5826": {
-  "genre": true,
-  "tagged": true,
-  "title": "Oira no Yakyuu"
- },
- "58344": {
-  "genre": true,
-  "tagged": true,
-  "title": "11-piki no Neko Marathon Taikai"
- },
- "58490": {
-  "genre": true,
-  "tagged": true,
-  "title": "Shen Zhi Yi Jiao"
- },
- "58567": {
-  "genre": false,
-  "tagged": false,
-  "title": "Ore dake Level Up na Ken Season 2: Arise from the Shadow"
- },
- "5872": {
-  "genre": true,
-  "tagged": true,
-  "title": "Doubutsu Mura no Sports Day"
- },
- "58796": {
-  "genre": true,
-  "tagged": true,
-  "title": "Swing!! PV"
- },
- "58886": {
-  "genre": false,
-  "tagged": false,
-  "title": "Darwin Jihen"
- },
- "58913": {
-  "genre": false,
-  "tagged": false,
-  "title": "Hikaru ga Shinda Natsu"
- },
- "58919": {
-  "genre": true,
-  "tagged": true,
-  "title": "Hyakuemu."
- },
- "58941": {
-  "genre": true,
-  "tagged": true,
-  "title": "Emerald no Wa"
- },
- "59036": {
-  "genre": false,
-  "tagged": false,
-  "title": "Shitasaki kara Koi 2nd Season"
- },
- "59192": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kimetsu no Yaiba Movie 1: Mugenjou-hen - Akaza Sairai"
- },
- "59305": {
-  "genre": true,
-  "tagged": true,
-  "title": "Oh Pilseung Korea"
- },
- "5941": {
-  "genre": true,
-  "tagged": true,
-  "title": "Cross Game"
- },
- "59497": {
-  "genre": true,
-  "tagged": true,
-  "title": "Rising Impact Season 2"
- },
- "59500": {
-  "genre": true,
-  "tagged": true,
-  "title": "Butai ni Tatte"
- },
- "59845": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kaoru Hana wa Rin to Saku"
- },
- "60035": {
-  "genre": true,
-  "tagged": true,
-  "title": "Garbage Time PV"
- },
- "60091": {
-  "genre": true,
-  "tagged": true,
-  "title": "Taka no Tsume Gaiden \"Himitsu Kyuusha: Uma no Hizume\""
- },
- "60092": {
-  "genre": true,
-  "tagged": true,
-  "title": "Taka no Tsume Gaiden \"Himitsu Kyuusha: Uma no Hizume - Grand Prix\""
- },
- "60093": {
-  "genre": true,
-  "tagged": true,
-  "title": "Taka no Tsume Gaiden \"Himitsu Kyuusha: Uma no Hizume - Derby Conquest\""
- },
- "60371": {
-  "genre": false,
-  "tagged": false,
-  "title": "Seihantai na Kimi to Boku"
- },
- "60662": {
-  "genre": false,
-  "tagged": false,
-  "title": "Neko ni Naritai Tamagawa-kun"
- },
- "60775": {
-  "genre": true,
-  "tagged": true,
-  "title": "Blue Lock Additional Time"
- },
- "60782": {
-  "genre": true,
-  "tagged": true,
-  "title": "Itsuka no Watashi Yori"
- },
- "60969": {
-  "genre": false,
-  "tagged": false,
-  "title": "Taiyou yori mo Mabushii Hoshi"
- },
- "61146": {
-  "genre": false,
-  "tagged": false,
-  "title": "Tamaranai no wa Koi nano ka"
- },
- "61179": {
-  "genre": true,
-  "tagged": true,
-  "title": "Kimetsu no Yaiba x MLB"
- },
- "61267": {
-  "genre": true,
-  "tagged": true,
-  "title": "Kinnikuman x Cup Noodles: Power Up shita Pro-hen"
- },
- "61335": {
-  "genre": true,
-  "tagged": true,
-  "title": "Medalist 2nd Season"
- },
- "61862": {
-  "genre": true,
-  "tagged": true,
-  "title": "Google Play de Chou Musou!? Tensei shitara Android User Datta."
- },
- "62290": {
-  "genre": true,
-  "tagged": true,
-  "title": "Tokyo Great Bears Opening Movie"
- },
- "62419": {
-  "genre": false,
-  "tagged": false,
-  "title": "Jebal Joyonghi Jom Hae!"
- },
- "62634": {
-  "genre": false,
-  "tagged": false,
-  "title": "Given: 10th Mix"
- },
- "627": {
-  "genre": true,
-  "tagged": true,
-  "title": "Major S1"
- },
- "63248": {
-  "genre": true,
-  "tagged": true,
-  "title": "Ookii Onnanoko wa Suki desu ka?"
- },
- "634": {
-  "genre": false,
-  "tagged": false,
-  "title": "Koi Kaze"
- },
- "63982": {
-  "genre": true,
-  "tagged": true,
-  "title": "Mask de Camelo"
- },
- "64047": {
-  "genre": true,
-  "tagged": true,
-  "title": "Kira"
- },
- "6840": {
-  "genre": true,
-  "tagged": true,
-  "title": "Mabo no Daikyousou"
- },
- "6842": {
-  "genre": true,
-  "tagged": true,
-  "title": "Oyoge ya Oyoge"
- },
- "7054": {
-  "genre": false,
-  "tagged": false,
-  "title": "Kaichou wa Maid-sama!"
- },
- "7498": {
-  "genre": true,
-  "tagged": true,
-  "title": "Doubutsu Olympic Taikai"
- },
- "7501": {
-  "genre": true,
-  "tagged": true,
-  "title": "Kintarou Taiiku Nikki"
- },
- "7655": {
-  "genre": true,
-  "tagged": true,
-  "title": "Major S6"
- },
- "8423": {
-  "genre": true,
-  "tagged": true,
-  "title": "Ookiku Furikabutte: Natsu no Scorebook"
- },
- "9989": {
-  "genre": false,
-  "tagged": false,
-  "title": "Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai."
+ "genres": {
+  "Sports": {
+   "10110": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mayo Chiki!"
+   },
+   "10360": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kinniku Banzuke: Kongou-kun no Daibouken!"
+   },
+   "10800": {
+    "genre": true,
+    "tagged": true,
+    "title": "Chihayafuru"
+   },
+   "10886": {
+    "genre": true,
+    "tagged": true,
+    "title": "Nurarihyon no Mago: Gekitou Dai Futsal Taikai! Nuragumi W Cup!!"
+   },
+   "11061": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hunter x Hunter (2011)"
+   },
+   "11111": {
+    "genre": false,
+    "tagged": false,
+    "title": "Another"
+   },
+   "11355": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kono Danshi, Uchuujin to Tatakaemasu."
+   },
+   "11689": {
+    "genre": true,
+    "tagged": true,
+    "title": "CCW: Crazy Clay Wrestling"
+   },
+   "11763": {
+    "genre": true,
+    "tagged": true,
+    "title": "Sekai de Ichiban Tsuyoku Naritai!"
+   },
+   "11771": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kuroko no Basket"
+   },
+   "1185": {
+    "genre": true,
+    "tagged": true,
+    "title": "Battle Athletess Daiundoukai"
+   },
+   "1186": {
+    "genre": true,
+    "tagged": true,
+    "title": "Battle Athletess Daiundoukai (TV)"
+   },
+   "1210": {
+    "genre": false,
+    "tagged": false,
+    "title": "NHK ni Youkoso!"
+   },
+   "12531": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sakamichi no Apollon"
+   },
+   "135": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hikaru no Go"
+   },
+   "1351": {
+    "genre": false,
+    "tagged": false,
+    "title": "Angel Cop"
+   },
+   "1409": {
+    "genre": true,
+    "tagged": true,
+    "title": "IGPX: Immortal Grand Prix"
+   },
+   "14397": {
+    "genre": true,
+    "tagged": true,
+    "title": "Chihayafuru 2"
+   },
+   "14741": {
+    "genre": false,
+    "tagged": false,
+    "title": "Chuunibyou demo Koi ga Shitai!"
+   },
+   "14753": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hori-san to Miyamura-kun"
+   },
+   "14813": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yahari Ore no Seishun Love Comedy wa Machigatteiru."
+   },
+   "15125": {
+    "genre": true,
+    "tagged": true,
+    "title": "Teekyuu"
+   },
+   "15439": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kono Danshi, Ningyo Hiroimashita."
+   },
+   "15487": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kuroko no Basket NG-shuu"
+   },
+   "1596": {
+    "genre": true,
+    "tagged": true,
+    "title": "Arcade Gamer Fubuki"
+   },
+   "15977": {
+    "genre": true,
+    "tagged": true,
+    "title": "Winner"
+   },
+   "16149": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kick-Heart"
+   },
+   "1639": {
+    "genre": false,
+    "tagged": false,
+    "title": "Boku no Pico"
+   },
+   "16572": {
+    "genre": true,
+    "tagged": true,
+    "title": "Dokgotak: Taeyang-eul Hyanghae Deonjyeola"
+   },
+   "1689": {
+    "genre": false,
+    "tagged": false,
+    "title": "Byousoku 5 Centimeter"
+   },
+   "16916": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kuroko no Basket: Tip Off"
+   },
+   "17819": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kyoto Animation: Suiei-hen"
+   },
+   "18179": {
+    "genre": true,
+    "tagged": true,
+    "title": "Yowamushi Pedal"
+   },
+   "1842": {
+    "genre": true,
+    "tagged": true,
+    "title": "Major S3"
+   },
+   "18443": {
+    "genre": true,
+    "tagged": true,
+    "title": "Field ni Soyogu Kaze"
+   },
+   "18507": {
+    "genre": true,
+    "tagged": true,
+    "title": "Free!"
+   },
+   "1859": {
+    "genre": true,
+    "tagged": true,
+    "title": "Grappler Baki"
+   },
+   "18745": {
+    "genre": false,
+    "tagged": false,
+    "title": "Chihayafuru 2: Waga Miyo ni Furu Nagame Shima ni"
+   },
+   "199": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sen to Chihiro no Kamikakushi"
+   },
+   "20159": {
+    "genre": false,
+    "tagged": false,
+    "title": "Pokemon: The Origin"
+   },
+   "2034": {
+    "genre": false,
+    "tagged": false,
+    "title": "Lovely★Complex"
+   },
+   "20583": {
+    "genre": true,
+    "tagged": true,
+    "title": "Haikyuu!!"
+   },
+   "21009": {
+    "genre": true,
+    "tagged": true,
+    "title": "Sekai de Ichiban Tsuyoku Naritai! Specials"
+   },
+   "21105": {
+    "genre": false,
+    "tagged": false,
+    "title": "Love Stage!!"
+   },
+   "21325": {
+    "genre": false,
+    "tagged": false,
+    "title": "Pupipo!"
+   },
+   "2159": {
+    "genre": true,
+    "tagged": true,
+    "title": "Ookiku Furikabutte"
+   },
+   "2183": {
+    "genre": true,
+    "tagged": true,
+    "title": "Ayane-chan High Kick!"
+   },
+   "22135": {
+    "genre": true,
+    "tagged": true,
+    "title": "Ping Pong the Animation"
+   },
+   "22205": {
+    "genre": true,
+    "tagged": true,
+    "title": "Shounen Sunday CM: Be Blues! Ao ni Nare"
+   },
+   "22265": {
+    "genre": true,
+    "tagged": true,
+    "title": "Free! Eternal Summer"
+   },
+   "2236": {
+    "genre": false,
+    "tagged": false,
+    "title": "Toki wo Kakeru Shoujo"
+   },
+   "22535": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kiseijuu: Sei no Kakuritsu"
+   },
+   "22605": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kerokero Keroppi no Ganbare! Keroppees"
+   },
+   "22609": {
+    "genre": true,
+    "tagged": true,
+    "title": "Patty & Jimmy no Kimikoso Superstar"
+   },
+   "23273": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shigatsu wa Kimi no Uso"
+   },
+   "23283": {
+    "genre": false,
+    "tagged": false,
+    "title": "Zankyou no Terror"
+   },
+   "23441": {
+    "genre": false,
+    "tagged": false,
+    "title": "Love Stage!!: Chotto ja Nakutte"
+   },
+   "23759": {
+    "genre": true,
+    "tagged": true,
+    "title": "Oira no Ski"
+   },
+   "24237": {
+    "genre": true,
+    "tagged": true,
+    "title": "Surprise 4 U."
+   },
+   "24277": {
+    "genre": true,
+    "tagged": true,
+    "title": "Yowamushi Pedal: Grande Road"
+   },
+   "25303": {
+    "genre": true,
+    "tagged": true,
+    "title": "Haikyuu!! Lev Genzan!"
+   },
+   "26213": {
+    "genre": false,
+    "tagged": false,
+    "title": "Free! Eternal Summer: Kindan no All Hard!"
+   },
+   "27561": {
+    "genre": true,
+    "tagged": true,
+    "title": "J League wo 100-bai Tanoshiku Miru Houhou!!"
+   },
+   "27989": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hibike! Euphonium"
+   },
+   "28035": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kitsune no Home Run Ou"
+   },
+   "28171": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma"
+   },
+   "28223": {
+    "genre": false,
+    "tagged": false,
+    "title": "Death Parade"
+   },
+   "288": {
+    "genre": true,
+    "tagged": true,
+    "title": "Bakuten Shoot Beyblade"
+   },
+   "28851": {
+    "genre": false,
+    "tagged": false,
+    "title": "Koe no Katachi"
+   },
+   "28891": {
+    "genre": true,
+    "tagged": true,
+    "title": "Haikyuu!! Second Season"
+   },
+   "29073": {
+    "genre": true,
+    "tagged": true,
+    "title": "Tottori U-turn"
+   },
+   "29501": {
+    "genre": true,
+    "tagged": true,
+    "title": "Neko no Sakusen"
+   },
+   "2959": {
+    "genre": false,
+    "tagged": false,
+    "title": "Utsukushiki Sei no Dendoushi Reirei"
+   },
+   "2966": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ookami to Koushinryou"
+   },
+   "29755": {
+    "genre": true,
+    "tagged": true,
+    "title": "Haikyuu!! Movie 1: Owari to Hajimari"
+   },
+   "29803": {
+    "genre": false,
+    "tagged": false,
+    "title": "Overlord"
+   },
+   "30015": {
+    "genre": false,
+    "tagged": false,
+    "title": "ReLIFE"
+   },
+   "30346": {
+    "genre": false,
+    "tagged": false,
+    "title": "Doukyuusei"
+   },
+   "30364": {
+    "genre": true,
+    "tagged": true,
+    "title": "Haikyuu!! Movie 2: Shousha to Haisha"
+   },
+   "30831": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kono Subarashii Sekai ni Shukufuku wo!"
+   },
+   "31177": {
+    "genre": true,
+    "tagged": true,
+    "title": "Yakyuubu Aruaru"
+   },
+   "31327": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma OVA"
+   },
+   "31404": {
+    "genre": false,
+    "tagged": false,
+    "title": "Netoge no Yome wa Onnanoko ja Nai to Omotta?"
+   },
+   "31465": {
+    "genre": true,
+    "tagged": true,
+    "title": "Pichiko Dakyuubu USA-hen"
+   },
+   "31693": {
+    "genre": true,
+    "tagged": true,
+    "title": "Ashita Tenki ni Naare Omake"
+   },
+   "31942": {
+    "genre": true,
+    "tagged": true,
+    "title": "Shooting Hero"
+   },
+   "32182": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mob Psycho 100"
+   },
+   "3226": {
+    "genre": true,
+    "tagged": true,
+    "title": "Major S4"
+   },
+   "32281": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimi no Na wa."
+   },
+   "32282": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma: Ni no Sara"
+   },
+   "32324": {
+    "genre": true,
+    "tagged": true,
+    "title": "Shounen Sunday CM: Major 2nd"
+   },
+   "32483": {
+    "genre": true,
+    "tagged": true,
+    "title": "Cheer Danshi!!"
+   },
+   "32831": {
+    "genre": true,
+    "tagged": true,
+    "title": "Hungry to Win"
+   },
+   "32935": {
+    "genre": true,
+    "tagged": true,
+    "title": "Haikyuu!! Karasuno Koukou vs. Shiratorizawa Gakuen Koukou"
+   },
+   "32947": {
+    "genre": true,
+    "tagged": true,
+    "title": "Battery"
+   },
+   "32995": {
+    "genre": true,
+    "tagged": true,
+    "title": "Yuri!!! on Ice"
+   },
+   "33283": {
+    "genre": true,
+    "tagged": true,
+    "title": "Nude Batter Tetsuo"
+   },
+   "33352": {
+    "genre": false,
+    "tagged": false,
+    "title": "Violet Evergarden"
+   },
+   "33487": {
+    "genre": false,
+    "tagged": false,
+    "title": "Masamune-kun no Revenge"
+   },
+   "33533": {
+    "genre": true,
+    "tagged": true,
+    "title": "Tokyo Onlypic"
+   },
+   "33543": {
+    "genre": true,
+    "tagged": true,
+    "title": "Tanahashi Hiroshi X Mameshiba Pro Wrestling"
+   },
+   "33544": {
+    "genre": true,
+    "tagged": true,
+    "title": "InaDan Movie x Mameshiba Collab CM"
+   },
+   "33654": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hitorijime My Hero"
+   },
+   "33798": {
+    "genre": true,
+    "tagged": true,
+    "title": "Cheer Danshi!! Recap"
+   },
+   "34239": {
+    "genre": true,
+    "tagged": true,
+    "title": "Mutsugo to Ouma no Monogatari"
+   },
+   "34280": {
+    "genre": false,
+    "tagged": false,
+    "title": "Gamers!"
+   },
+   "34382": {
+    "genre": false,
+    "tagged": false,
+    "title": "Citrus"
+   },
+   "34403": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hajimete no Gal"
+   },
+   "34443": {
+    "genre": true,
+    "tagged": true,
+    "title": "Baki"
+   },
+   "34453": {
+    "genre": true,
+    "tagged": true,
+    "title": "Uma Musume: Pretty Derby PV"
+   },
+   "34480": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma: Ni no Sara OVA"
+   },
+   "34548": {
+    "genre": true,
+    "tagged": true,
+    "title": "Cheer Danshi!! Specials"
+   },
+   "34599": {
+    "genre": false,
+    "tagged": false,
+    "title": "Made in Abyss"
+   },
+   "34659": {
+    "genre": false,
+    "tagged": false,
+    "title": "Otokonoko ♂ Delivery"
+   },
+   "34822": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tsuki ga Kirei"
+   },
+   "35073": {
+    "genre": false,
+    "tagged": false,
+    "title": "Overlord II"
+   },
+   "35110": {
+    "genre": true,
+    "tagged": true,
+    "title": "Haikyuu!! Movie 3: Sainou to Sense"
+   },
+   "35111": {
+    "genre": true,
+    "tagged": true,
+    "title": "Haikyuu!! Movie 4: Concept no Tatakai"
+   },
+   "35321": {
+    "genre": true,
+    "tagged": true,
+    "title": "Haikyuu!! Tokushuu! Haru-kou Volley ni Kaketa Seishun"
+   },
+   "35327": {
+    "genre": true,
+    "tagged": true,
+    "title": "Hiyoko no Basket Movie: Last Game 0401"
+   },
+   "35382": {
+    "genre": true,
+    "tagged": true,
+    "title": "Yuri!!! on Ice: Yuri Plisetsky GPF in Barcelona EX - Welcome to The Madness"
+   },
+   "35466": {
+    "genre": false,
+    "tagged": false,
+    "title": "ReLIFE: Kanketsu-hen"
+   },
+   "35507": {
+    "genre": false,
+    "tagged": false,
+    "title": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e"
+   },
+   "35528": {
+    "genre": true,
+    "tagged": true,
+    "title": "Tteodori Kkachi"
+   },
+   "35529": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kkachi ae Nalgae"
+   },
+   "35602": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tsuki ga Kirei: Michinori"
+   },
+   "35639": {
+    "genre": false,
+    "tagged": false,
+    "title": "Just Because!"
+   },
+   "35788": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma: San no Sara"
+   },
+   "35790": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tate no Yuusha no Nariagari"
+   },
+   "35806": {
+    "genre": true,
+    "tagged": true,
+    "title": "Haikyuu!! vs. \"Akaten\""
+   },
+   "35860": {
+    "genre": false,
+    "tagged": false,
+    "title": "Karakai Jouzu no Takagi-san"
+   },
+   "359": {
+    "genre": true,
+    "tagged": true,
+    "title": "I'll/CKBC"
+   },
+   "35912": {
+    "genre": true,
+    "tagged": true,
+    "title": "Qingwa Wangguo"
+   },
+   "36038": {
+    "genre": false,
+    "tagged": false,
+    "title": "Net-juu no Susume"
+   },
+   "36062": {
+    "genre": true,
+    "tagged": true,
+    "title": "Soccer"
+   },
+   "36098": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimi no Suizou wo Tabetai"
+   },
+   "36119": {
+    "genre": true,
+    "tagged": true,
+    "title": "Uma no Friends"
+   },
+   "36214": {
+    "genre": false,
+    "tagged": false,
+    "title": "Asagao to Kase-san."
+   },
+   "36297": {
+    "genre": true,
+    "tagged": true,
+    "title": "Hachigatsu no Cinderella Nine PV"
+   },
+   "36539": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tsuki ga Kirei Special"
+   },
+   "36653": {
+    "genre": true,
+    "tagged": true,
+    "title": "Tsurune: Kazemai Koukou Kyuudou-bu"
+   },
+   "36704": {
+    "genre": true,
+    "tagged": true,
+    "title": "Free! Dive to the Future"
+   },
+   "36793": {
+    "genre": false,
+    "tagged": false,
+    "title": "3D Kanojo: Real Girl"
+   },
+   "36862": {
+    "genre": false,
+    "tagged": false,
+    "title": "Made in Abyss Movie 3: Fukaki Tamashii no Reimei"
+   },
+   "36949": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma: San no Sara - Tootsuki Ressha-hen"
+   },
+   "36962": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma: San no Sara - Kyokuseiryou no Erina"
+   },
+   "37259": {
+    "genre": true,
+    "tagged": true,
+    "title": "Hanebado!"
+   },
+   "37358": {
+    "genre": true,
+    "tagged": true,
+    "title": "Boat Race Marugame Image Talent Mimika"
+   },
+   "37379": {
+    "genre": true,
+    "tagged": true,
+    "title": "Chihayafuru 3"
+   },
+   "37407": {
+    "genre": false,
+    "tagged": false,
+    "title": "Penguin Highway"
+   },
+   "37448": {
+    "genre": true,
+    "tagged": true,
+    "title": "Ladyspo"
+   },
+   "37621": {
+    "genre": false,
+    "tagged": false,
+    "title": "Karakai Jouzu no Takagi-san: Water Slide"
+   },
+   "37675": {
+    "genre": false,
+    "tagged": false,
+    "title": "Overlord III"
+   },
+   "37775": {
+    "genre": true,
+    "tagged": true,
+    "title": "Slide"
+   },
+   "37779": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yakusoku no Neverland"
+   },
+   "37786": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yagate Kimi ni Naru"
+   },
+   "37806": {
+    "genre": false,
+    "tagged": false,
+    "title": "Gunjou no Magmell"
+   },
+   "37965": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kaze ga Tsuyoku Fuiteiru"
+   },
+   "37972": {
+    "genre": true,
+    "tagged": true,
+    "title": "Hoshiai no Sora"
+   },
+   "37982": {
+    "genre": false,
+    "tagged": false,
+    "title": "Domestic na Kanojo"
+   },
+   "37999": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen"
+   },
+   "38098": {
+    "genre": true,
+    "tagged": true,
+    "title": "Mix: Meisei Story"
+   },
+   "38217": {
+    "genre": false,
+    "tagged": false,
+    "title": "Wei, Kanjian Erduo La!"
+   },
+   "38397": {
+    "genre": false,
+    "tagged": false,
+    "title": "Nande Koko ni Sensei ga!?"
+   },
+   "38529": {
+    "genre": true,
+    "tagged": true,
+    "title": "Rifle Is Beautiful"
+   },
+   "38554": {
+    "genre": true,
+    "tagged": true,
+    "title": "Aoku Tsuzuku Pass"
+   },
+   "38691": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dr. Stone"
+   },
+   "38753": {
+    "genre": false,
+    "tagged": false,
+    "title": "Araburu Kisetsu no Otome-domo yo."
+   },
+   "3887": {
+    "genre": true,
+    "tagged": true,
+    "title": "Ookiku Furikabutte: Kihon no Kihon"
+   },
+   "38883": {
+    "genre": true,
+    "tagged": true,
+    "title": "Haikyuu!! To the Top"
+   },
+   "38921": {
+    "genre": true,
+    "tagged": true,
+    "title": "Tsurune: Kazemai Koukou Kyuudou-bu - Yabai"
+   },
+   "38992": {
+    "genre": false,
+    "tagged": false,
+    "title": "Rikei ga Koi ni Ochita no de Shoumei shitemita."
+   },
+   "38993": {
+    "genre": false,
+    "tagged": false,
+    "title": "Karakai Jouzu no Takagi-san 2"
+   },
+   "390": {
+    "genre": true,
+    "tagged": true,
+    "title": "Suzuka"
+   },
+   "39014": {
+    "genre": true,
+    "tagged": true,
+    "title": "Free! Movie 3: Road to the World - Yume"
+   },
+   "39326": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kawaikereba Hentai demo Suki ni Natte Kuremasu ka?"
+   },
+   "39380": {
+    "genre": false,
+    "tagged": false,
+    "title": "Wei, Kanjian Erduo La! 2"
+   },
+   "39498": {
+    "genre": true,
+    "tagged": true,
+    "title": "Asobuild Concept Video"
+   },
+   "39533": {
+    "genre": false,
+    "tagged": false,
+    "title": "Given"
+   },
+   "39535": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mushoku Tensei: Isekai Ittara Honki Dasu"
+   },
+   "39545": {
+    "genre": false,
+    "tagged": false,
+    "title": "Fragtime"
+   },
+   "39566": {
+    "genre": true,
+    "tagged": true,
+    "title": "Ooi no Teiou"
+   },
+   "39761": {
+    "genre": false,
+    "tagged": false,
+    "title": "Saezuru Tori wa Habatakanai: The Clouds Gather"
+   },
+   "39790": {
+    "genre": false,
+    "tagged": false,
+    "title": "Adachi to Shimamura"
+   },
+   "39966": {
+    "genre": true,
+    "tagged": true,
+    "title": "Tamayomi"
+   },
+   "40128": {
+    "genre": false,
+    "tagged": false,
+    "title": "Arte"
+   },
+   "40155": {
+    "genre": true,
+    "tagged": true,
+    "title": "Tokyo 2020 Olympics CMs"
+   },
+   "40262": {
+    "genre": true,
+    "tagged": true,
+    "title": "Haikyuu!! Riku vs. Kuu"
+   },
+   "40349": {
+    "genre": true,
+    "tagged": true,
+    "title": "Shounen Sunday CM: All-Star Total Appearance"
+   },
+   "40350": {
+    "genre": true,
+    "tagged": true,
+    "title": "Shounen Sunday CM: Ganba! Fly High"
+   },
+   "40372": {
+    "genre": true,
+    "tagged": true,
+    "title": "Haikyuu!! (OVA)"
+   },
+   "40410": {
+    "genre": true,
+    "tagged": true,
+    "title": "Ring no Seraph"
+   },
+   "40421": {
+    "genre": false,
+    "tagged": false,
+    "title": "Given Movie 1"
+   },
+   "40491": {
+    "genre": false,
+    "tagged": false,
+    "title": "Gwahoheub"
+   },
+   "40530": {
+    "genre": false,
+    "tagged": false,
+    "title": "Jaku-Chara Tomozaki-kun"
+   },
+   "40591": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kaguya-sama wa Kokurasetai? Tensai-tachi no Renai Zunousen"
+   },
+   "40606": {
+    "genre": true,
+    "tagged": true,
+    "title": "Captain Tsubasa (2018) Special"
+   },
+   "40615": {
+    "genre": false,
+    "tagged": false,
+    "title": "Umibe no Étranger"
+   },
+   "40646": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yes ka No ka Hanbun ka"
+   },
+   "40679": {
+    "genre": true,
+    "tagged": true,
+    "title": "2.43: Seiin Koukou Danshi Volley-bu"
+   },
+   "40694": {
+    "genre": true,
+    "tagged": true,
+    "title": "Dosukoi!! Tarou"
+   },
+   "40769": {
+    "genre": true,
+    "tagged": true,
+    "title": "Rifle Is Beautiful: Zenkoku Taikai Is Mokuzen"
+   },
+   "40776": {
+    "genre": true,
+    "tagged": true,
+    "title": "Haikyuu!! To the Top Part 2"
+   },
+   "40786": {
+    "genre": true,
+    "tagged": true,
+    "title": "Skate-Leading☆Stars"
+   },
+   "40832": {
+    "genre": true,
+    "tagged": true,
+    "title": "Mukashi Keibanashi"
+   },
+   "40839": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kanojo, Okarishimasu"
+   },
+   "40845": {
+    "genre": false,
+    "tagged": false,
+    "title": "Marudase Kintarou"
+   },
+   "40852": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dr. Stone: Stone Wars"
+   },
+   "40904": {
+    "genre": false,
+    "tagged": false,
+    "title": "Bokutachi no Remake"
+   },
+   "41084": {
+    "genre": false,
+    "tagged": false,
+    "title": "Made in Abyss: Retsujitsu no Ougonkyou"
+   },
+   "41105": {
+    "genre": true,
+    "tagged": true,
+    "title": "Chihayafuru 3: Ima Hitotabi no"
+   },
+   "41111": {
+    "genre": true,
+    "tagged": true,
+    "title": "Dennou Senshi Dokan-kun: Champ Dokan"
+   },
+   "41226": {
+    "genre": false,
+    "tagged": false,
+    "title": "Uzaki-chan wa Asobitai!"
+   },
+   "41298": {
+    "genre": true,
+    "tagged": true,
+    "title": "Go for 2020"
+   },
+   "41389": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tonikaku Kawaii"
+   },
+   "41466": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kyojinzoku no Hanayome"
+   },
+   "41710": {
+    "genre": false,
+    "tagged": false,
+    "title": "Genjitsu Shugi Yuusha no Oukoku Saikenki"
+   },
+   "41951": {
+    "genre": true,
+    "tagged": true,
+    "title": "Mukashi Keibanashi 2nd Season"
+   },
+   "4224": {
+    "genre": false,
+    "tagged": false,
+    "title": "Toradora!"
+   },
+   "42245": {
+    "genre": true,
+    "tagged": true,
+    "title": "Tiger Mask Pilot Film"
+   },
+   "42855": {
+    "genre": false,
+    "tagged": false,
+    "title": "Fudanshi Shoukan: Isekai de Shinjuu ni Hameraremashita"
+   },
+   "42897": {
+    "genre": false,
+    "tagged": false,
+    "title": "Horimiya"
+   },
+   "431": {
+    "genre": false,
+    "tagged": false,
+    "title": "Howl no Ugoku Shiro"
+   },
+   "43412": {
+    "genre": true,
+    "tagged": true,
+    "title": "Qiguai de Qiusai"
+   },
+   "43417": {
+    "genre": true,
+    "tagged": true,
+    "title": "Pocari Sweat Run Carnival 2019"
+   },
+   "43969": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kanojo mo Kanojo"
+   },
+   "44055": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sasaki to Miyano"
+   },
+   "44074": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shiguang Dailiren"
+   },
+   "44274": {
+    "genre": true,
+    "tagged": true,
+    "title": "Puraore! Pride of Orange"
+   },
+   "4440": {
+    "genre": true,
+    "tagged": true,
+    "title": "Sugata Sanshirou"
+   },
+   "44712": {
+    "genre": true,
+    "tagged": true,
+    "title": "Qiudao"
+   },
+   "44744": {
+    "genre": true,
+    "tagged": true,
+    "title": "Duobiao"
+   },
+   "44931": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tonikaku Kawaii: SNS"
+   },
+   "45055": {
+    "genre": false,
+    "tagged": false,
+    "title": "Taishou Otome Otogibanashi"
+   },
+   "45079": {
+    "genre": true,
+    "tagged": true,
+    "title": "Gui Tu Da Zuozhan"
+   },
+   "45576": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mushoku Tensei: Isekai Ittara Honki Dasu Part 2"
+   },
+   "45585": {
+    "genre": true,
+    "tagged": true,
+    "title": "2.43 Mini Anime: Volleyball Kouza"
+   },
+   "45598": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tonikaku Kawaii: Kaisou"
+   },
+   "45604": {
+    "genre": false,
+    "tagged": false,
+    "title": "Jaku-Chara Tomozaki-kun Specials"
+   },
+   "46478": {
+    "genre": true,
+    "tagged": true,
+    "title": "Jisu Shaonian"
+   },
+   "47104": {
+    "genre": true,
+    "tagged": true,
+    "title": "Jisu Liu Kong Qiu"
+   },
+   "47591": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kuro Gal ni Natta kara Shinyuu to shitemita."
+   },
+   "48406": {
+    "genre": true,
+    "tagged": true,
+    "title": "Re-Main"
+   },
+   "4866": {
+    "genre": false,
+    "tagged": false,
+    "title": "Pico x CoCo x Chico"
+   },
+   "48736": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sono Bisque Doll wa Koi wo Suru"
+   },
+   "48895": {
+    "genre": false,
+    "tagged": false,
+    "title": "Overlord IV"
+   },
+   "49052": {
+    "genre": true,
+    "tagged": true,
+    "title": "Ao Ashi"
+   },
+   "49053": {
+    "genre": false,
+    "tagged": false,
+    "title": "Given: Uragawa no Sonzai"
+   },
+   "49059": {
+    "genre": false,
+    "tagged": false,
+    "title": "Unbelievable Space Love"
+   },
+   "49200": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shiguang Dailiren Fanwai Pian: Biwu Zhaoqin"
+   },
+   "49202": {
+    "genre": false,
+    "tagged": false,
+    "title": "Semantic Error"
+   },
+   "49258": {
+    "genre": true,
+    "tagged": true,
+    "title": "Mori no Yakyuudan"
+   },
+   "49303": {
+    "genre": false,
+    "tagged": false,
+    "title": "Alice to Therese no Maboroshi Koujou"
+   },
+   "49430": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mignon"
+   },
+   "49460": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mori no Kuma-san, Toumin-chuu."
+   },
+   "49470": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mamahaha no Tsurego ga Motokano datta"
+   },
+   "49581": {
+    "genre": true,
+    "tagged": true,
+    "title": "Natsu ga Hajimaru."
+   },
+   "49596": {
+    "genre": true,
+    "tagged": true,
+    "title": "Blue Lock"
+   },
+   "49721": {
+    "genre": false,
+    "tagged": false,
+    "title": "Karakai Jouzu no Takagi-san 3"
+   },
+   "49722": {
+    "genre": false,
+    "tagged": false,
+    "title": "Karakai Jouzu no Takagi-san Movie"
+   },
+   "49909": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kotarou wa Hitorigurashi"
+   },
+   "49969": {
+    "genre": true,
+    "tagged": true,
+    "title": "Tribe Nine"
+   },
+   "49975": {
+    "genre": true,
+    "tagged": true,
+    "title": "Heroes"
+   },
+   "50183": {
+    "genre": false,
+    "tagged": false,
+    "title": "Blue Giant"
+   },
+   "50185": {
+    "genre": true,
+    "tagged": true,
+    "title": "Ryman's Club"
+   },
+   "50209": {
+    "genre": true,
+    "tagged": true,
+    "title": "Sorairo Utility"
+   },
+   "5028": {
+    "genre": true,
+    "tagged": true,
+    "title": "Major S5"
+   },
+   "5029": {
+    "genre": true,
+    "tagged": true,
+    "title": "Major Movie: Yuujou no Winning Shot"
+   },
+   "50316": {
+    "genre": false,
+    "tagged": false,
+    "title": "Nadame Sukashi Negotiation"
+   },
+   "50379": {
+    "genre": true,
+    "tagged": true,
+    "title": "Shoot! Goal to the Future"
+   },
+   "5040": {
+    "genre": true,
+    "tagged": true,
+    "title": "One Outs"
+   },
+   "50425": {
+    "genre": false,
+    "tagged": false,
+    "title": "Fuufu Ijou, Koibito Miman."
+   },
+   "50612": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dr. Stone: Ryuusui"
+   },
+   "50672": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sasaki to Miyano: Koi ni Kizuku Mae no Chotto Shita Hanashi."
+   },
+   "50796": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimi wa Houkago Insomnia"
+   },
+   "5085": {
+    "genre": true,
+    "tagged": true,
+    "title": "Nakedyouth"
+   },
+   "51179": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mushoku Tensei II: Isekai Ittara Honki Dasu"
+   },
+   "51403": {
+    "genre": false,
+    "tagged": false,
+    "title": "Renai Flops"
+   },
+   "51440": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sasaki to Miyano Movie: Sotsugyou-hen"
+   },
+   "51482": {
+    "genre": true,
+    "tagged": true,
+    "title": "Generic Riot!!"
+   },
+   "51533": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tonikaku Kawaii: Seifuku"
+   },
+   "51552": {
+    "genre": false,
+    "tagged": false,
+    "title": "Watashi no Shiawase na Kekkon"
+   },
+   "51877": {
+    "genre": true,
+    "tagged": true,
+    "title": "Wo Men de Dong Ao"
+   },
+   "52173": {
+    "genre": false,
+    "tagged": false,
+    "title": "Koori Zokusei Danshi to Cool na Douryou Joshi"
+   },
+   "52211": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mashle"
+   },
+   "52299": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ore dake Level Up na Ken"
+   },
+   "52305": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tomo-chan wa Onnanoko!"
+   },
+   "52578": {
+    "genre": false,
+    "tagged": false,
+    "title": "Boku no Kokoro no Yabai Yatsu"
+   },
+   "52615": {
+    "genre": true,
+    "tagged": true,
+    "title": "Shounen Sunday CM: LOVe"
+   },
+   "52616": {
+    "genre": true,
+    "tagged": true,
+    "title": "Shounen Sunday CM: Major"
+   },
+   "52618": {
+    "genre": true,
+    "tagged": true,
+    "title": "Shounen Sunday CM: H2"
+   },
+   "52622": {
+    "genre": true,
+    "tagged": true,
+    "title": "Shounen Sunday CM: Fantasista"
+   },
+   "52640": {
+    "genre": true,
+    "tagged": true,
+    "title": "Shounen Sunday CM: Dan Doh!!"
+   },
+   "52641": {
+    "genre": true,
+    "tagged": true,
+    "title": "Shounen Sunday CM: Dan Doh!! Xi"
+   },
+   "52742": {
+    "genre": true,
+    "tagged": true,
+    "title": "Haikyuu!! Movie: Gomisuteba no Kessen"
+   },
+   "52753": {
+    "genre": true,
+    "tagged": true,
+    "title": "Faqiu Xian"
+   },
+   "52771": {
+    "genre": true,
+    "tagged": true,
+    "title": "Benghuai 3rd: Gainian Donghua Duanpian - Dong Zhi Jiyi"
+   },
+   "52917": {
+    "genre": true,
+    "tagged": true,
+    "title": "Fubiao"
+   },
+   "53126": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yamada-kun to Lv999 no Koi wo Suru"
+   },
+   "53379": {
+    "genre": false,
+    "tagged": false,
+    "title": "Uchi no Kaisha no Chiisai Senpai no Hanashi"
+   },
+   "53670": {
+    "genre": true,
+    "tagged": true,
+    "title": "Blue Archive: Beautiful Day Dreamer"
+   },
+   "53749": {
+    "genre": true,
+    "tagged": true,
+    "title": "Bokutachi no American Football"
+   },
+   "5391": {
+    "genre": false,
+    "tagged": false,
+    "title": "Pico to Chico"
+   },
+   "53923": {
+    "genre": true,
+    "tagged": true,
+    "title": "W Hai feat. Yasunao Yoshida"
+   },
+   "54004": {
+    "genre": true,
+    "tagged": true,
+    "title": "J Sports ID (Masanobu Hiraoka)"
+   },
+   "54119": {
+    "genre": true,
+    "tagged": true,
+    "title": "Fighting 32nd Olympic"
+   },
+   "54275": {
+    "genre": false,
+    "tagged": false,
+    "title": "Temple"
+   },
+   "54352": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kyou, Watashi no Monogatari ga Hashirimasu."
+   },
+   "54547": {
+    "genre": true,
+    "tagged": true,
+    "title": "FIFA"
+   },
+   "54692": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shitasaki kara Koi"
+   },
+   "54714": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo"
+   },
+   "54744": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san"
+   },
+   "54792": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mask Danshi wa Koishitakunai noni"
+   },
+   "54838": {
+    "genre": true,
+    "tagged": true,
+    "title": "Ugoku Tabi, Suzushii."
+   },
+   "54865": {
+    "genre": true,
+    "tagged": true,
+    "title": "Blue Lock vs. U-20 Japan"
+   },
+   "54866": {
+    "genre": true,
+    "tagged": true,
+    "title": "Blue Lock: Episode Nagi"
+   },
+   "54928": {
+    "genre": true,
+    "tagged": true,
+    "title": "Tsunotsuno Taisou"
+   },
+   "55194": {
+    "genre": true,
+    "tagged": true,
+    "title": "Ooi! Tonbo"
+   },
+   "553": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yami no Matsuei"
+   },
+   "55318": {
+    "genre": true,
+    "tagged": true,
+    "title": "Medalist"
+   },
+   "55319": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kyou, Watashi no Monogatari ga Hashirimasu.: Another Side-hen"
+   },
+   "55531": {
+    "genre": true,
+    "tagged": true,
+    "title": "Bingxue Zhi Yue"
+   },
+   "55690": {
+    "genre": false,
+    "tagged": false,
+    "title": "Boku no Kokoro no Yabai Yatsu 2nd Season"
+   },
+   "558": {
+    "genre": true,
+    "tagged": true,
+    "title": "Major S2"
+   },
+   "55813": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mashle: Shinkakusha Kouho Senbatsu Shiken-hen"
+   },
+   "55818": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mushoku Tensei II: Isekai Ittara Honki Dasu - Shugo Jutsushi Fitz"
+   },
+   "55844": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tasogare Out Focus"
+   },
+   "55866": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yubisaki to Renren"
+   },
+   "55888": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2"
+   },
+   "5589": {
+    "genre": true,
+    "tagged": true,
+    "title": "Offside Girl"
+   },
+   "55973": {
+    "genre": false,
+    "tagged": false,
+    "title": "30-sai made Doutei dato Mahoutsukai ni Nareru Rashii"
+   },
+   "56070": {
+    "genre": true,
+    "tagged": true,
+    "title": "Tousan no Sebangou"
+   },
+   "56106": {
+    "genre": true,
+    "tagged": true,
+    "title": "Bear Bear Bear Kuma Punch!! Daiundoukai-hen"
+   },
+   "56146": {
+    "genre": false,
+    "tagged": false,
+    "title": "Good Night World"
+   },
+   "56402": {
+    "genre": false,
+    "tagged": false,
+    "title": "Gwahoheub Special"
+   },
+   "56451": {
+    "genre": true,
+    "tagged": true,
+    "title": "Nareai Serve"
+   },
+   "56734": {
+    "genre": false,
+    "tagged": false,
+    "title": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta"
+   },
+   "5674": {
+    "genre": true,
+    "tagged": true,
+    "title": "Ashita no Yukinojou"
+   },
+   "57099": {
+    "genre": false,
+    "tagged": false,
+    "title": "Na Nare Hana Nare"
+   },
+   "57181": {
+    "genre": true,
+    "tagged": true,
+    "title": "Ao no Hako"
+   },
+   "57487": {
+    "genre": true,
+    "tagged": true,
+    "title": "Rising Impact"
+   },
+   "578": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hotaru no Haka"
+   },
+   "57979": {
+    "genre": true,
+    "tagged": true,
+    "title": "Eyeshield 21: 21st Anniversary PV"
+   },
+   "5812": {
+    "genre": true,
+    "tagged": true,
+    "title": "Doubutsu Sumo Taikai"
+   },
+   "58125": {
+    "genre": false,
+    "tagged": false,
+    "title": "Look Back"
+   },
+   "5814": {
+    "genre": true,
+    "tagged": true,
+    "title": "Dankichi-jima no Olympic Taikai"
+   },
+   "58224": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ore dake Level Up na Ken: How to Get Stronger"
+   },
+   "5826": {
+    "genre": true,
+    "tagged": true,
+    "title": "Oira no Yakyuu"
+   },
+   "58344": {
+    "genre": true,
+    "tagged": true,
+    "title": "11-piki no Neko Marathon Taikai"
+   },
+   "58490": {
+    "genre": true,
+    "tagged": true,
+    "title": "Shen Zhi Yi Jiao"
+   },
+   "58567": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ore dake Level Up na Ken Season 2: Arise from the Shadow"
+   },
+   "5872": {
+    "genre": true,
+    "tagged": true,
+    "title": "Doubutsu Mura no Sports Day"
+   },
+   "58796": {
+    "genre": true,
+    "tagged": true,
+    "title": "Swing!! PV"
+   },
+   "58886": {
+    "genre": false,
+    "tagged": false,
+    "title": "Darwin Jihen"
+   },
+   "58913": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hikaru ga Shinda Natsu"
+   },
+   "58919": {
+    "genre": true,
+    "tagged": true,
+    "title": "Hyakuemu."
+   },
+   "58941": {
+    "genre": true,
+    "tagged": true,
+    "title": "Emerald no Wa"
+   },
+   "59036": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shitasaki kara Koi 2nd Season"
+   },
+   "59192": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimetsu no Yaiba Movie 1: Mugenjou-hen - Akaza Sairai"
+   },
+   "59305": {
+    "genre": true,
+    "tagged": true,
+    "title": "Oh Pilseung Korea"
+   },
+   "5941": {
+    "genre": true,
+    "tagged": true,
+    "title": "Cross Game"
+   },
+   "59497": {
+    "genre": true,
+    "tagged": true,
+    "title": "Rising Impact Season 2"
+   },
+   "59500": {
+    "genre": true,
+    "tagged": true,
+    "title": "Butai ni Tatte"
+   },
+   "59845": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kaoru Hana wa Rin to Saku"
+   },
+   "60035": {
+    "genre": true,
+    "tagged": true,
+    "title": "Garbage Time PV"
+   },
+   "60091": {
+    "genre": true,
+    "tagged": true,
+    "title": "Taka no Tsume Gaiden \"Himitsu Kyuusha: Uma no Hizume\""
+   },
+   "60092": {
+    "genre": true,
+    "tagged": true,
+    "title": "Taka no Tsume Gaiden \"Himitsu Kyuusha: Uma no Hizume - Grand Prix\""
+   },
+   "60093": {
+    "genre": true,
+    "tagged": true,
+    "title": "Taka no Tsume Gaiden \"Himitsu Kyuusha: Uma no Hizume - Derby Conquest\""
+   },
+   "60371": {
+    "genre": false,
+    "tagged": false,
+    "title": "Seihantai na Kimi to Boku"
+   },
+   "60662": {
+    "genre": false,
+    "tagged": false,
+    "title": "Neko ni Naritai Tamagawa-kun"
+   },
+   "60775": {
+    "genre": true,
+    "tagged": true,
+    "title": "Blue Lock Additional Time"
+   },
+   "60782": {
+    "genre": true,
+    "tagged": true,
+    "title": "Itsuka no Watashi Yori"
+   },
+   "60969": {
+    "genre": false,
+    "tagged": false,
+    "title": "Taiyou yori mo Mabushii Hoshi"
+   },
+   "61146": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tamaranai no wa Koi nano ka"
+   },
+   "61179": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kimetsu no Yaiba x MLB"
+   },
+   "61267": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kinnikuman x Cup Noodles: Power Up shita Pro-hen"
+   },
+   "61335": {
+    "genre": true,
+    "tagged": true,
+    "title": "Medalist 2nd Season"
+   },
+   "61862": {
+    "genre": true,
+    "tagged": true,
+    "title": "Google Play de Chou Musou!? Tensei shitara Android User Datta."
+   },
+   "62290": {
+    "genre": true,
+    "tagged": true,
+    "title": "Tokyo Great Bears Opening Movie"
+   },
+   "62419": {
+    "genre": false,
+    "tagged": false,
+    "title": "Jebal Joyonghi Jom Hae!"
+   },
+   "62634": {
+    "genre": false,
+    "tagged": false,
+    "title": "Given: 10th Mix"
+   },
+   "627": {
+    "genre": true,
+    "tagged": true,
+    "title": "Major S1"
+   },
+   "63248": {
+    "genre": true,
+    "tagged": true,
+    "title": "Ookii Onnanoko wa Suki desu ka?"
+   },
+   "634": {
+    "genre": false,
+    "tagged": false,
+    "title": "Koi Kaze"
+   },
+   "63982": {
+    "genre": true,
+    "tagged": true,
+    "title": "Mask de Camelo"
+   },
+   "64047": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kira"
+   },
+   "6840": {
+    "genre": true,
+    "tagged": true,
+    "title": "Mabo no Daikyousou"
+   },
+   "6842": {
+    "genre": true,
+    "tagged": true,
+    "title": "Oyoge ya Oyoge"
+   },
+   "7054": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kaichou wa Maid-sama!"
+   },
+   "7498": {
+    "genre": true,
+    "tagged": true,
+    "title": "Doubutsu Olympic Taikai"
+   },
+   "7501": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kintarou Taiiku Nikki"
+   },
+   "7655": {
+    "genre": true,
+    "tagged": true,
+    "title": "Major S6"
+   },
+   "8423": {
+    "genre": true,
+    "tagged": true,
+    "title": "Ookiku Furikabutte: Natsu no Scorebook"
+   },
+   "9989": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai."
+   }
+  },
+  "Yaoi": {
+   "10110": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mayo Chiki!"
+   },
+   "10360": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kinniku Banzuke: Kongou-kun no Daibouken!"
+   },
+   "10800": {
+    "genre": false,
+    "tagged": false,
+    "title": "Chihayafuru"
+   },
+   "10886": {
+    "genre": false,
+    "tagged": false,
+    "title": "Nurarihyon no Mago: Gekitou Dai Futsal Taikai! Nuragumi W Cup!!"
+   },
+   "11061": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hunter x Hunter (2011)"
+   },
+   "11111": {
+    "genre": false,
+    "tagged": false,
+    "title": "Another"
+   },
+   "11355": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kono Danshi, Uchuujin to Tatakaemasu."
+   },
+   "11689": {
+    "genre": false,
+    "tagged": false,
+    "title": "CCW: Crazy Clay Wrestling"
+   },
+   "11763": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sekai de Ichiban Tsuyoku Naritai!"
+   },
+   "11771": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kuroko no Basket"
+   },
+   "1185": {
+    "genre": false,
+    "tagged": false,
+    "title": "Battle Athletess Daiundoukai"
+   },
+   "1186": {
+    "genre": false,
+    "tagged": false,
+    "title": "Battle Athletess Daiundoukai (TV)"
+   },
+   "1210": {
+    "genre": false,
+    "tagged": false,
+    "title": "NHK ni Youkoso!"
+   },
+   "12531": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sakamichi no Apollon"
+   },
+   "135": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hikaru no Go"
+   },
+   "1351": {
+    "genre": false,
+    "tagged": false,
+    "title": "Angel Cop"
+   },
+   "1409": {
+    "genre": false,
+    "tagged": false,
+    "title": "IGPX: Immortal Grand Prix"
+   },
+   "14397": {
+    "genre": false,
+    "tagged": false,
+    "title": "Chihayafuru 2"
+   },
+   "14741": {
+    "genre": false,
+    "tagged": false,
+    "title": "Chuunibyou demo Koi ga Shitai!"
+   },
+   "14753": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hori-san to Miyamura-kun"
+   },
+   "14813": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yahari Ore no Seishun Love Comedy wa Machigatteiru."
+   },
+   "15125": {
+    "genre": false,
+    "tagged": false,
+    "title": "Teekyuu"
+   },
+   "15439": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kono Danshi, Ningyo Hiroimashita."
+   },
+   "15487": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kuroko no Basket NG-shuu"
+   },
+   "1596": {
+    "genre": false,
+    "tagged": false,
+    "title": "Arcade Gamer Fubuki"
+   },
+   "15977": {
+    "genre": false,
+    "tagged": false,
+    "title": "Winner"
+   },
+   "16149": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kick-Heart"
+   },
+   "1639": {
+    "genre": true,
+    "tagged": true,
+    "title": "Boku no Pico"
+   },
+   "16572": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dokgotak: Taeyang-eul Hyanghae Deonjyeola"
+   },
+   "1689": {
+    "genre": false,
+    "tagged": false,
+    "title": "Byousoku 5 Centimeter"
+   },
+   "16916": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kuroko no Basket: Tip Off"
+   },
+   "17819": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kyoto Animation: Suiei-hen"
+   },
+   "18179": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yowamushi Pedal"
+   },
+   "1842": {
+    "genre": false,
+    "tagged": false,
+    "title": "Major S3"
+   },
+   "18443": {
+    "genre": false,
+    "tagged": false,
+    "title": "Field ni Soyogu Kaze"
+   },
+   "18507": {
+    "genre": false,
+    "tagged": false,
+    "title": "Free!"
+   },
+   "1859": {
+    "genre": false,
+    "tagged": false,
+    "title": "Grappler Baki"
+   },
+   "18745": {
+    "genre": false,
+    "tagged": false,
+    "title": "Chihayafuru 2: Waga Miyo ni Furu Nagame Shima ni"
+   },
+   "199": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sen to Chihiro no Kamikakushi"
+   },
+   "20159": {
+    "genre": false,
+    "tagged": false,
+    "title": "Pokemon: The Origin"
+   },
+   "2034": {
+    "genre": false,
+    "tagged": false,
+    "title": "Lovely★Complex"
+   },
+   "20583": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!!"
+   },
+   "21009": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sekai de Ichiban Tsuyoku Naritai! Specials"
+   },
+   "21105": {
+    "genre": true,
+    "tagged": true,
+    "title": "Love Stage!!"
+   },
+   "21325": {
+    "genre": false,
+    "tagged": false,
+    "title": "Pupipo!"
+   },
+   "2159": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ookiku Furikabutte"
+   },
+   "2183": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ayane-chan High Kick!"
+   },
+   "22135": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ping Pong the Animation"
+   },
+   "22205": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: Be Blues! Ao ni Nare"
+   },
+   "22265": {
+    "genre": false,
+    "tagged": false,
+    "title": "Free! Eternal Summer"
+   },
+   "2236": {
+    "genre": false,
+    "tagged": false,
+    "title": "Toki wo Kakeru Shoujo"
+   },
+   "22535": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kiseijuu: Sei no Kakuritsu"
+   },
+   "22605": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kerokero Keroppi no Ganbare! Keroppees"
+   },
+   "22609": {
+    "genre": false,
+    "tagged": false,
+    "title": "Patty & Jimmy no Kimikoso Superstar"
+   },
+   "23273": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shigatsu wa Kimi no Uso"
+   },
+   "23283": {
+    "genre": false,
+    "tagged": false,
+    "title": "Zankyou no Terror"
+   },
+   "23441": {
+    "genre": true,
+    "tagged": true,
+    "title": "Love Stage!!: Chotto ja Nakutte"
+   },
+   "23759": {
+    "genre": false,
+    "tagged": false,
+    "title": "Oira no Ski"
+   },
+   "24237": {
+    "genre": false,
+    "tagged": false,
+    "title": "Surprise 4 U."
+   },
+   "24277": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yowamushi Pedal: Grande Road"
+   },
+   "25303": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Lev Genzan!"
+   },
+   "26213": {
+    "genre": false,
+    "tagged": false,
+    "title": "Free! Eternal Summer: Kindan no All Hard!"
+   },
+   "27561": {
+    "genre": false,
+    "tagged": false,
+    "title": "J League wo 100-bai Tanoshiku Miru Houhou!!"
+   },
+   "27989": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hibike! Euphonium"
+   },
+   "28035": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kitsune no Home Run Ou"
+   },
+   "28171": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma"
+   },
+   "28223": {
+    "genre": false,
+    "tagged": false,
+    "title": "Death Parade"
+   },
+   "288": {
+    "genre": false,
+    "tagged": false,
+    "title": "Bakuten Shoot Beyblade"
+   },
+   "28851": {
+    "genre": false,
+    "tagged": false,
+    "title": "Koe no Katachi"
+   },
+   "28891": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Second Season"
+   },
+   "29073": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tottori U-turn"
+   },
+   "29501": {
+    "genre": false,
+    "tagged": false,
+    "title": "Neko no Sakusen"
+   },
+   "2959": {
+    "genre": false,
+    "tagged": false,
+    "title": "Utsukushiki Sei no Dendoushi Reirei"
+   },
+   "2966": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ookami to Koushinryou"
+   },
+   "29755": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Movie 1: Owari to Hajimari"
+   },
+   "29803": {
+    "genre": false,
+    "tagged": false,
+    "title": "Overlord"
+   },
+   "30015": {
+    "genre": false,
+    "tagged": false,
+    "title": "ReLIFE"
+   },
+   "30346": {
+    "genre": true,
+    "tagged": true,
+    "title": "Doukyuusei"
+   },
+   "30364": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Movie 2: Shousha to Haisha"
+   },
+   "30831": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kono Subarashii Sekai ni Shukufuku wo!"
+   },
+   "31177": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yakyuubu Aruaru"
+   },
+   "31327": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma OVA"
+   },
+   "31404": {
+    "genre": false,
+    "tagged": false,
+    "title": "Netoge no Yome wa Onnanoko ja Nai to Omotta?"
+   },
+   "31465": {
+    "genre": false,
+    "tagged": false,
+    "title": "Pichiko Dakyuubu USA-hen"
+   },
+   "31693": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ashita Tenki ni Naare Omake"
+   },
+   "31942": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shooting Hero"
+   },
+   "32182": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mob Psycho 100"
+   },
+   "3226": {
+    "genre": false,
+    "tagged": false,
+    "title": "Major S4"
+   },
+   "32281": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimi no Na wa."
+   },
+   "32282": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma: Ni no Sara"
+   },
+   "32324": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: Major 2nd"
+   },
+   "32483": {
+    "genre": false,
+    "tagged": false,
+    "title": "Cheer Danshi!!"
+   },
+   "32831": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hungry to Win"
+   },
+   "32935": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Karasuno Koukou vs. Shiratorizawa Gakuen Koukou"
+   },
+   "32947": {
+    "genre": false,
+    "tagged": false,
+    "title": "Battery"
+   },
+   "32995": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yuri!!! on Ice"
+   },
+   "33283": {
+    "genre": false,
+    "tagged": false,
+    "title": "Nude Batter Tetsuo"
+   },
+   "33352": {
+    "genre": false,
+    "tagged": false,
+    "title": "Violet Evergarden"
+   },
+   "33487": {
+    "genre": false,
+    "tagged": false,
+    "title": "Masamune-kun no Revenge"
+   },
+   "33533": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tokyo Onlypic"
+   },
+   "33543": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tanahashi Hiroshi X Mameshiba Pro Wrestling"
+   },
+   "33544": {
+    "genre": false,
+    "tagged": false,
+    "title": "InaDan Movie x Mameshiba Collab CM"
+   },
+   "33654": {
+    "genre": true,
+    "tagged": true,
+    "title": "Hitorijime My Hero"
+   },
+   "33798": {
+    "genre": false,
+    "tagged": false,
+    "title": "Cheer Danshi!! Recap"
+   },
+   "34239": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mutsugo to Ouma no Monogatari"
+   },
+   "34280": {
+    "genre": false,
+    "tagged": false,
+    "title": "Gamers!"
+   },
+   "34382": {
+    "genre": false,
+    "tagged": false,
+    "title": "Citrus"
+   },
+   "34403": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hajimete no Gal"
+   },
+   "34443": {
+    "genre": false,
+    "tagged": false,
+    "title": "Baki"
+   },
+   "34453": {
+    "genre": false,
+    "tagged": false,
+    "title": "Uma Musume: Pretty Derby PV"
+   },
+   "34480": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma: Ni no Sara OVA"
+   },
+   "34548": {
+    "genre": false,
+    "tagged": false,
+    "title": "Cheer Danshi!! Specials"
+   },
+   "34599": {
+    "genre": false,
+    "tagged": false,
+    "title": "Made in Abyss"
+   },
+   "34659": {
+    "genre": true,
+    "tagged": true,
+    "title": "Otokonoko ♂ Delivery"
+   },
+   "34822": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tsuki ga Kirei"
+   },
+   "35073": {
+    "genre": false,
+    "tagged": false,
+    "title": "Overlord II"
+   },
+   "35110": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Movie 3: Sainou to Sense"
+   },
+   "35111": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Movie 4: Concept no Tatakai"
+   },
+   "35321": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Tokushuu! Haru-kou Volley ni Kaketa Seishun"
+   },
+   "35327": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hiyoko no Basket Movie: Last Game 0401"
+   },
+   "35382": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yuri!!! on Ice: Yuri Plisetsky GPF in Barcelona EX - Welcome to The Madness"
+   },
+   "35466": {
+    "genre": false,
+    "tagged": false,
+    "title": "ReLIFE: Kanketsu-hen"
+   },
+   "35507": {
+    "genre": false,
+    "tagged": false,
+    "title": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e"
+   },
+   "35528": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tteodori Kkachi"
+   },
+   "35529": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kkachi ae Nalgae"
+   },
+   "35602": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tsuki ga Kirei: Michinori"
+   },
+   "35639": {
+    "genre": false,
+    "tagged": false,
+    "title": "Just Because!"
+   },
+   "35788": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma: San no Sara"
+   },
+   "35790": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tate no Yuusha no Nariagari"
+   },
+   "35806": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! vs. \"Akaten\""
+   },
+   "35860": {
+    "genre": false,
+    "tagged": false,
+    "title": "Karakai Jouzu no Takagi-san"
+   },
+   "359": {
+    "genre": false,
+    "tagged": false,
+    "title": "I'll/CKBC"
+   },
+   "35912": {
+    "genre": false,
+    "tagged": false,
+    "title": "Qingwa Wangguo"
+   },
+   "36038": {
+    "genre": false,
+    "tagged": false,
+    "title": "Net-juu no Susume"
+   },
+   "36062": {
+    "genre": false,
+    "tagged": false,
+    "title": "Soccer"
+   },
+   "36098": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimi no Suizou wo Tabetai"
+   },
+   "36119": {
+    "genre": false,
+    "tagged": false,
+    "title": "Uma no Friends"
+   },
+   "36214": {
+    "genre": false,
+    "tagged": false,
+    "title": "Asagao to Kase-san."
+   },
+   "36297": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hachigatsu no Cinderella Nine PV"
+   },
+   "36539": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tsuki ga Kirei Special"
+   },
+   "36653": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tsurune: Kazemai Koukou Kyuudou-bu"
+   },
+   "36704": {
+    "genre": false,
+    "tagged": false,
+    "title": "Free! Dive to the Future"
+   },
+   "36793": {
+    "genre": false,
+    "tagged": false,
+    "title": "3D Kanojo: Real Girl"
+   },
+   "36862": {
+    "genre": false,
+    "tagged": false,
+    "title": "Made in Abyss Movie 3: Fukaki Tamashii no Reimei"
+   },
+   "36949": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma: San no Sara - Tootsuki Ressha-hen"
+   },
+   "36962": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma: San no Sara - Kyokuseiryou no Erina"
+   },
+   "37259": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hanebado!"
+   },
+   "37358": {
+    "genre": false,
+    "tagged": false,
+    "title": "Boat Race Marugame Image Talent Mimika"
+   },
+   "37379": {
+    "genre": false,
+    "tagged": false,
+    "title": "Chihayafuru 3"
+   },
+   "37407": {
+    "genre": false,
+    "tagged": false,
+    "title": "Penguin Highway"
+   },
+   "37448": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ladyspo"
+   },
+   "37621": {
+    "genre": false,
+    "tagged": false,
+    "title": "Karakai Jouzu no Takagi-san: Water Slide"
+   },
+   "37675": {
+    "genre": false,
+    "tagged": false,
+    "title": "Overlord III"
+   },
+   "37775": {
+    "genre": false,
+    "tagged": false,
+    "title": "Slide"
+   },
+   "37779": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yakusoku no Neverland"
+   },
+   "37786": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yagate Kimi ni Naru"
+   },
+   "37806": {
+    "genre": false,
+    "tagged": false,
+    "title": "Gunjou no Magmell"
+   },
+   "37965": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kaze ga Tsuyoku Fuiteiru"
+   },
+   "37972": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hoshiai no Sora"
+   },
+   "37982": {
+    "genre": false,
+    "tagged": false,
+    "title": "Domestic na Kanojo"
+   },
+   "37999": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen"
+   },
+   "38098": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mix: Meisei Story"
+   },
+   "38217": {
+    "genre": true,
+    "tagged": true,
+    "title": "Wei, Kanjian Erduo La!"
+   },
+   "38397": {
+    "genre": false,
+    "tagged": false,
+    "title": "Nande Koko ni Sensei ga!?"
+   },
+   "38529": {
+    "genre": false,
+    "tagged": false,
+    "title": "Rifle Is Beautiful"
+   },
+   "38554": {
+    "genre": false,
+    "tagged": false,
+    "title": "Aoku Tsuzuku Pass"
+   },
+   "38691": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dr. Stone"
+   },
+   "38753": {
+    "genre": false,
+    "tagged": false,
+    "title": "Araburu Kisetsu no Otome-domo yo."
+   },
+   "3887": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ookiku Furikabutte: Kihon no Kihon"
+   },
+   "38883": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! To the Top"
+   },
+   "38921": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tsurune: Kazemai Koukou Kyuudou-bu - Yabai"
+   },
+   "38992": {
+    "genre": false,
+    "tagged": false,
+    "title": "Rikei ga Koi ni Ochita no de Shoumei shitemita."
+   },
+   "38993": {
+    "genre": false,
+    "tagged": false,
+    "title": "Karakai Jouzu no Takagi-san 2"
+   },
+   "390": {
+    "genre": false,
+    "tagged": false,
+    "title": "Suzuka"
+   },
+   "39014": {
+    "genre": false,
+    "tagged": false,
+    "title": "Free! Movie 3: Road to the World - Yume"
+   },
+   "39326": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kawaikereba Hentai demo Suki ni Natte Kuremasu ka?"
+   },
+   "39380": {
+    "genre": true,
+    "tagged": true,
+    "title": "Wei, Kanjian Erduo La! 2"
+   },
+   "39498": {
+    "genre": false,
+    "tagged": false,
+    "title": "Asobuild Concept Video"
+   },
+   "39533": {
+    "genre": true,
+    "tagged": true,
+    "title": "Given"
+   },
+   "39535": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mushoku Tensei: Isekai Ittara Honki Dasu"
+   },
+   "39545": {
+    "genre": false,
+    "tagged": false,
+    "title": "Fragtime"
+   },
+   "39566": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ooi no Teiou"
+   },
+   "39761": {
+    "genre": true,
+    "tagged": true,
+    "title": "Saezuru Tori wa Habatakanai: The Clouds Gather"
+   },
+   "39790": {
+    "genre": false,
+    "tagged": false,
+    "title": "Adachi to Shimamura"
+   },
+   "39966": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tamayomi"
+   },
+   "40128": {
+    "genre": false,
+    "tagged": false,
+    "title": "Arte"
+   },
+   "40155": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tokyo 2020 Olympics CMs"
+   },
+   "40262": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Riku vs. Kuu"
+   },
+   "40349": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: All-Star Total Appearance"
+   },
+   "40350": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: Ganba! Fly High"
+   },
+   "40372": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! (OVA)"
+   },
+   "40410": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ring no Seraph"
+   },
+   "40421": {
+    "genre": true,
+    "tagged": true,
+    "title": "Given Movie 1"
+   },
+   "40491": {
+    "genre": true,
+    "tagged": true,
+    "title": "Gwahoheub"
+   },
+   "40530": {
+    "genre": false,
+    "tagged": false,
+    "title": "Jaku-Chara Tomozaki-kun"
+   },
+   "40591": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kaguya-sama wa Kokurasetai? Tensai-tachi no Renai Zunousen"
+   },
+   "40606": {
+    "genre": false,
+    "tagged": false,
+    "title": "Captain Tsubasa (2018) Special"
+   },
+   "40615": {
+    "genre": true,
+    "tagged": true,
+    "title": "Umibe no Étranger"
+   },
+   "40646": {
+    "genre": true,
+    "tagged": true,
+    "title": "Yes ka No ka Hanbun ka"
+   },
+   "40679": {
+    "genre": false,
+    "tagged": false,
+    "title": "2.43: Seiin Koukou Danshi Volley-bu"
+   },
+   "40694": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dosukoi!! Tarou"
+   },
+   "40769": {
+    "genre": false,
+    "tagged": false,
+    "title": "Rifle Is Beautiful: Zenkoku Taikai Is Mokuzen"
+   },
+   "40776": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! To the Top Part 2"
+   },
+   "40786": {
+    "genre": false,
+    "tagged": false,
+    "title": "Skate-Leading☆Stars"
+   },
+   "40832": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mukashi Keibanashi"
+   },
+   "40839": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kanojo, Okarishimasu"
+   },
+   "40845": {
+    "genre": true,
+    "tagged": true,
+    "title": "Marudase Kintarou"
+   },
+   "40852": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dr. Stone: Stone Wars"
+   },
+   "40904": {
+    "genre": false,
+    "tagged": false,
+    "title": "Bokutachi no Remake"
+   },
+   "41084": {
+    "genre": false,
+    "tagged": false,
+    "title": "Made in Abyss: Retsujitsu no Ougonkyou"
+   },
+   "41105": {
+    "genre": false,
+    "tagged": false,
+    "title": "Chihayafuru 3: Ima Hitotabi no"
+   },
+   "41111": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dennou Senshi Dokan-kun: Champ Dokan"
+   },
+   "41226": {
+    "genre": false,
+    "tagged": false,
+    "title": "Uzaki-chan wa Asobitai!"
+   },
+   "41298": {
+    "genre": false,
+    "tagged": false,
+    "title": "Go for 2020"
+   },
+   "41389": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tonikaku Kawaii"
+   },
+   "41466": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kyojinzoku no Hanayome"
+   },
+   "41710": {
+    "genre": false,
+    "tagged": false,
+    "title": "Genjitsu Shugi Yuusha no Oukoku Saikenki"
+   },
+   "41951": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mukashi Keibanashi 2nd Season"
+   },
+   "4224": {
+    "genre": false,
+    "tagged": false,
+    "title": "Toradora!"
+   },
+   "42245": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tiger Mask Pilot Film"
+   },
+   "42855": {
+    "genre": true,
+    "tagged": true,
+    "title": "Fudanshi Shoukan: Isekai de Shinjuu ni Hameraremashita"
+   },
+   "42897": {
+    "genre": false,
+    "tagged": false,
+    "title": "Horimiya"
+   },
+   "431": {
+    "genre": false,
+    "tagged": false,
+    "title": "Howl no Ugoku Shiro"
+   },
+   "43412": {
+    "genre": false,
+    "tagged": false,
+    "title": "Qiguai de Qiusai"
+   },
+   "43417": {
+    "genre": false,
+    "tagged": false,
+    "title": "Pocari Sweat Run Carnival 2019"
+   },
+   "43969": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kanojo mo Kanojo"
+   },
+   "44055": {
+    "genre": true,
+    "tagged": true,
+    "title": "Sasaki to Miyano"
+   },
+   "44074": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shiguang Dailiren"
+   },
+   "44274": {
+    "genre": false,
+    "tagged": false,
+    "title": "Puraore! Pride of Orange"
+   },
+   "4440": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sugata Sanshirou"
+   },
+   "44712": {
+    "genre": false,
+    "tagged": false,
+    "title": "Qiudao"
+   },
+   "44744": {
+    "genre": false,
+    "tagged": false,
+    "title": "Duobiao"
+   },
+   "44931": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tonikaku Kawaii: SNS"
+   },
+   "45055": {
+    "genre": false,
+    "tagged": false,
+    "title": "Taishou Otome Otogibanashi"
+   },
+   "45079": {
+    "genre": false,
+    "tagged": false,
+    "title": "Gui Tu Da Zuozhan"
+   },
+   "45576": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mushoku Tensei: Isekai Ittara Honki Dasu Part 2"
+   },
+   "45585": {
+    "genre": false,
+    "tagged": false,
+    "title": "2.43 Mini Anime: Volleyball Kouza"
+   },
+   "45598": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tonikaku Kawaii: Kaisou"
+   },
+   "45604": {
+    "genre": false,
+    "tagged": false,
+    "title": "Jaku-Chara Tomozaki-kun Specials"
+   },
+   "46478": {
+    "genre": false,
+    "tagged": false,
+    "title": "Jisu Shaonian"
+   },
+   "47104": {
+    "genre": false,
+    "tagged": false,
+    "title": "Jisu Liu Kong Qiu"
+   },
+   "47591": {
+    "genre": true,
+    "tagged": true,
+    "title": "Kuro Gal ni Natta kara Shinyuu to shitemita."
+   },
+   "48406": {
+    "genre": false,
+    "tagged": false,
+    "title": "Re-Main"
+   },
+   "4866": {
+    "genre": true,
+    "tagged": true,
+    "title": "Pico x CoCo x Chico"
+   },
+   "48736": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sono Bisque Doll wa Koi wo Suru"
+   },
+   "48895": {
+    "genre": false,
+    "tagged": false,
+    "title": "Overlord IV"
+   },
+   "49052": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ao Ashi"
+   },
+   "49053": {
+    "genre": true,
+    "tagged": true,
+    "title": "Given: Uragawa no Sonzai"
+   },
+   "49059": {
+    "genre": true,
+    "tagged": true,
+    "title": "Unbelievable Space Love"
+   },
+   "49200": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shiguang Dailiren Fanwai Pian: Biwu Zhaoqin"
+   },
+   "49202": {
+    "genre": true,
+    "tagged": true,
+    "title": "Semantic Error"
+   },
+   "49258": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mori no Yakyuudan"
+   },
+   "49303": {
+    "genre": false,
+    "tagged": false,
+    "title": "Alice to Therese no Maboroshi Koujou"
+   },
+   "49430": {
+    "genre": true,
+    "tagged": true,
+    "title": "Mignon"
+   },
+   "49460": {
+    "genre": true,
+    "tagged": true,
+    "title": "Mori no Kuma-san, Toumin-chuu."
+   },
+   "49470": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mamahaha no Tsurego ga Motokano datta"
+   },
+   "49581": {
+    "genre": false,
+    "tagged": false,
+    "title": "Natsu ga Hajimaru."
+   },
+   "49596": {
+    "genre": false,
+    "tagged": false,
+    "title": "Blue Lock"
+   },
+   "49721": {
+    "genre": false,
+    "tagged": false,
+    "title": "Karakai Jouzu no Takagi-san 3"
+   },
+   "49722": {
+    "genre": false,
+    "tagged": false,
+    "title": "Karakai Jouzu no Takagi-san Movie"
+   },
+   "49909": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kotarou wa Hitorigurashi"
+   },
+   "49969": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tribe Nine"
+   },
+   "49975": {
+    "genre": false,
+    "tagged": false,
+    "title": "Heroes"
+   },
+   "50183": {
+    "genre": false,
+    "tagged": false,
+    "title": "Blue Giant"
+   },
+   "50185": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ryman's Club"
+   },
+   "50209": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sorairo Utility"
+   },
+   "5028": {
+    "genre": false,
+    "tagged": false,
+    "title": "Major S5"
+   },
+   "5029": {
+    "genre": false,
+    "tagged": false,
+    "title": "Major Movie: Yuujou no Winning Shot"
+   },
+   "50316": {
+    "genre": false,
+    "tagged": false,
+    "title": "Nadame Sukashi Negotiation"
+   },
+   "50379": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shoot! Goal to the Future"
+   },
+   "5040": {
+    "genre": false,
+    "tagged": false,
+    "title": "One Outs"
+   },
+   "50425": {
+    "genre": false,
+    "tagged": false,
+    "title": "Fuufu Ijou, Koibito Miman."
+   },
+   "50612": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dr. Stone: Ryuusui"
+   },
+   "50672": {
+    "genre": true,
+    "tagged": true,
+    "title": "Sasaki to Miyano: Koi ni Kizuku Mae no Chotto Shita Hanashi."
+   },
+   "50796": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimi wa Houkago Insomnia"
+   },
+   "5085": {
+    "genre": true,
+    "tagged": true,
+    "title": "Nakedyouth"
+   },
+   "51179": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mushoku Tensei II: Isekai Ittara Honki Dasu"
+   },
+   "51403": {
+    "genre": false,
+    "tagged": false,
+    "title": "Renai Flops"
+   },
+   "51440": {
+    "genre": true,
+    "tagged": true,
+    "title": "Sasaki to Miyano Movie: Sotsugyou-hen"
+   },
+   "51482": {
+    "genre": false,
+    "tagged": false,
+    "title": "Generic Riot!!"
+   },
+   "51533": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tonikaku Kawaii: Seifuku"
+   },
+   "51552": {
+    "genre": false,
+    "tagged": false,
+    "title": "Watashi no Shiawase na Kekkon"
+   },
+   "51877": {
+    "genre": false,
+    "tagged": false,
+    "title": "Wo Men de Dong Ao"
+   },
+   "52173": {
+    "genre": false,
+    "tagged": false,
+    "title": "Koori Zokusei Danshi to Cool na Douryou Joshi"
+   },
+   "52211": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mashle"
+   },
+   "52299": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ore dake Level Up na Ken"
+   },
+   "52305": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tomo-chan wa Onnanoko!"
+   },
+   "52578": {
+    "genre": false,
+    "tagged": false,
+    "title": "Boku no Kokoro no Yabai Yatsu"
+   },
+   "52615": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: LOVe"
+   },
+   "52616": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: Major"
+   },
+   "52618": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: H2"
+   },
+   "52622": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: Fantasista"
+   },
+   "52640": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: Dan Doh!!"
+   },
+   "52641": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: Dan Doh!! Xi"
+   },
+   "52742": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Movie: Gomisuteba no Kessen"
+   },
+   "52753": {
+    "genre": false,
+    "tagged": false,
+    "title": "Faqiu Xian"
+   },
+   "52771": {
+    "genre": false,
+    "tagged": false,
+    "title": "Benghuai 3rd: Gainian Donghua Duanpian - Dong Zhi Jiyi"
+   },
+   "52917": {
+    "genre": false,
+    "tagged": false,
+    "title": "Fubiao"
+   },
+   "53126": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yamada-kun to Lv999 no Koi wo Suru"
+   },
+   "53379": {
+    "genre": false,
+    "tagged": false,
+    "title": "Uchi no Kaisha no Chiisai Senpai no Hanashi"
+   },
+   "53670": {
+    "genre": false,
+    "tagged": false,
+    "title": "Blue Archive: Beautiful Day Dreamer"
+   },
+   "53749": {
+    "genre": false,
+    "tagged": false,
+    "title": "Bokutachi no American Football"
+   },
+   "5391": {
+    "genre": true,
+    "tagged": true,
+    "title": "Pico to Chico"
+   },
+   "53923": {
+    "genre": false,
+    "tagged": false,
+    "title": "W Hai feat. Yasunao Yoshida"
+   },
+   "54004": {
+    "genre": false,
+    "tagged": false,
+    "title": "J Sports ID (Masanobu Hiraoka)"
+   },
+   "54119": {
+    "genre": false,
+    "tagged": false,
+    "title": "Fighting 32nd Olympic"
+   },
+   "54275": {
+    "genre": false,
+    "tagged": false,
+    "title": "Temple"
+   },
+   "54352": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kyou, Watashi no Monogatari ga Hashirimasu."
+   },
+   "54547": {
+    "genre": false,
+    "tagged": false,
+    "title": "FIFA"
+   },
+   "54692": {
+    "genre": true,
+    "tagged": true,
+    "title": "Shitasaki kara Koi"
+   },
+   "54714": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo"
+   },
+   "54744": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san"
+   },
+   "54792": {
+    "genre": true,
+    "tagged": true,
+    "title": "Mask Danshi wa Koishitakunai noni"
+   },
+   "54838": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ugoku Tabi, Suzushii."
+   },
+   "54865": {
+    "genre": false,
+    "tagged": false,
+    "title": "Blue Lock vs. U-20 Japan"
+   },
+   "54866": {
+    "genre": false,
+    "tagged": false,
+    "title": "Blue Lock: Episode Nagi"
+   },
+   "54928": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tsunotsuno Taisou"
+   },
+   "55194": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ooi! Tonbo"
+   },
+   "553": {
+    "genre": true,
+    "tagged": true,
+    "title": "Yami no Matsuei"
+   },
+   "55318": {
+    "genre": false,
+    "tagged": false,
+    "title": "Medalist"
+   },
+   "55319": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kyou, Watashi no Monogatari ga Hashirimasu.: Another Side-hen"
+   },
+   "55531": {
+    "genre": false,
+    "tagged": false,
+    "title": "Bingxue Zhi Yue"
+   },
+   "55690": {
+    "genre": false,
+    "tagged": false,
+    "title": "Boku no Kokoro no Yabai Yatsu 2nd Season"
+   },
+   "558": {
+    "genre": false,
+    "tagged": false,
+    "title": "Major S2"
+   },
+   "55813": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mashle: Shinkakusha Kouho Senbatsu Shiken-hen"
+   },
+   "55818": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mushoku Tensei II: Isekai Ittara Honki Dasu - Shugo Jutsushi Fitz"
+   },
+   "55844": {
+    "genre": true,
+    "tagged": true,
+    "title": "Tasogare Out Focus"
+   },
+   "55866": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yubisaki to Renren"
+   },
+   "55888": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2"
+   },
+   "5589": {
+    "genre": false,
+    "tagged": false,
+    "title": "Offside Girl"
+   },
+   "55973": {
+    "genre": true,
+    "tagged": true,
+    "title": "30-sai made Doutei dato Mahoutsukai ni Nareru Rashii"
+   },
+   "56070": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tousan no Sebangou"
+   },
+   "56106": {
+    "genre": false,
+    "tagged": false,
+    "title": "Bear Bear Bear Kuma Punch!! Daiundoukai-hen"
+   },
+   "56146": {
+    "genre": false,
+    "tagged": false,
+    "title": "Good Night World"
+   },
+   "56402": {
+    "genre": true,
+    "tagged": true,
+    "title": "Gwahoheub Special"
+   },
+   "56451": {
+    "genre": false,
+    "tagged": false,
+    "title": "Nareai Serve"
+   },
+   "56734": {
+    "genre": false,
+    "tagged": false,
+    "title": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta"
+   },
+   "5674": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ashita no Yukinojou"
+   },
+   "57099": {
+    "genre": false,
+    "tagged": false,
+    "title": "Na Nare Hana Nare"
+   },
+   "57181": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ao no Hako"
+   },
+   "57487": {
+    "genre": false,
+    "tagged": false,
+    "title": "Rising Impact"
+   },
+   "578": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hotaru no Haka"
+   },
+   "57979": {
+    "genre": false,
+    "tagged": false,
+    "title": "Eyeshield 21: 21st Anniversary PV"
+   },
+   "5812": {
+    "genre": false,
+    "tagged": false,
+    "title": "Doubutsu Sumo Taikai"
+   },
+   "58125": {
+    "genre": false,
+    "tagged": false,
+    "title": "Look Back"
+   },
+   "5814": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dankichi-jima no Olympic Taikai"
+   },
+   "58224": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ore dake Level Up na Ken: How to Get Stronger"
+   },
+   "5826": {
+    "genre": false,
+    "tagged": false,
+    "title": "Oira no Yakyuu"
+   },
+   "58344": {
+    "genre": false,
+    "tagged": false,
+    "title": "11-piki no Neko Marathon Taikai"
+   },
+   "58490": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shen Zhi Yi Jiao"
+   },
+   "58567": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ore dake Level Up na Ken Season 2: Arise from the Shadow"
+   },
+   "5872": {
+    "genre": false,
+    "tagged": false,
+    "title": "Doubutsu Mura no Sports Day"
+   },
+   "58796": {
+    "genre": false,
+    "tagged": false,
+    "title": "Swing!! PV"
+   },
+   "58886": {
+    "genre": false,
+    "tagged": false,
+    "title": "Darwin Jihen"
+   },
+   "58913": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hikaru ga Shinda Natsu"
+   },
+   "58919": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hyakuemu."
+   },
+   "58941": {
+    "genre": false,
+    "tagged": false,
+    "title": "Emerald no Wa"
+   },
+   "59036": {
+    "genre": true,
+    "tagged": true,
+    "title": "Shitasaki kara Koi 2nd Season"
+   },
+   "59192": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimetsu no Yaiba Movie 1: Mugenjou-hen - Akaza Sairai"
+   },
+   "59305": {
+    "genre": false,
+    "tagged": false,
+    "title": "Oh Pilseung Korea"
+   },
+   "5941": {
+    "genre": false,
+    "tagged": false,
+    "title": "Cross Game"
+   },
+   "59497": {
+    "genre": false,
+    "tagged": false,
+    "title": "Rising Impact Season 2"
+   },
+   "59500": {
+    "genre": false,
+    "tagged": false,
+    "title": "Butai ni Tatte"
+   },
+   "59845": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kaoru Hana wa Rin to Saku"
+   },
+   "60035": {
+    "genre": false,
+    "tagged": false,
+    "title": "Garbage Time PV"
+   },
+   "60091": {
+    "genre": false,
+    "tagged": false,
+    "title": "Taka no Tsume Gaiden \"Himitsu Kyuusha: Uma no Hizume\""
+   },
+   "60092": {
+    "genre": false,
+    "tagged": false,
+    "title": "Taka no Tsume Gaiden \"Himitsu Kyuusha: Uma no Hizume - Grand Prix\""
+   },
+   "60093": {
+    "genre": false,
+    "tagged": false,
+    "title": "Taka no Tsume Gaiden \"Himitsu Kyuusha: Uma no Hizume - Derby Conquest\""
+   },
+   "60371": {
+    "genre": false,
+    "tagged": false,
+    "title": "Seihantai na Kimi to Boku"
+   },
+   "60662": {
+    "genre": true,
+    "tagged": true,
+    "title": "Neko ni Naritai Tamagawa-kun"
+   },
+   "60775": {
+    "genre": false,
+    "tagged": false,
+    "title": "Blue Lock Additional Time"
+   },
+   "60782": {
+    "genre": false,
+    "tagged": false,
+    "title": "Itsuka no Watashi Yori"
+   },
+   "60969": {
+    "genre": false,
+    "tagged": false,
+    "title": "Taiyou yori mo Mabushii Hoshi"
+   },
+   "61146": {
+    "genre": true,
+    "tagged": true,
+    "title": "Tamaranai no wa Koi nano ka"
+   },
+   "61179": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimetsu no Yaiba x MLB"
+   },
+   "61267": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kinnikuman x Cup Noodles: Power Up shita Pro-hen"
+   },
+   "61335": {
+    "genre": false,
+    "tagged": false,
+    "title": "Medalist 2nd Season"
+   },
+   "61862": {
+    "genre": false,
+    "tagged": false,
+    "title": "Google Play de Chou Musou!? Tensei shitara Android User Datta."
+   },
+   "62290": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tokyo Great Bears Opening Movie"
+   },
+   "62419": {
+    "genre": true,
+    "tagged": true,
+    "title": "Jebal Joyonghi Jom Hae!"
+   },
+   "62634": {
+    "genre": true,
+    "tagged": true,
+    "title": "Given: 10th Mix"
+   },
+   "627": {
+    "genre": false,
+    "tagged": false,
+    "title": "Major S1"
+   },
+   "63248": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ookii Onnanoko wa Suki desu ka?"
+   },
+   "634": {
+    "genre": false,
+    "tagged": false,
+    "title": "Koi Kaze"
+   },
+   "63982": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mask de Camelo"
+   },
+   "64047": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kira"
+   },
+   "6840": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mabo no Daikyousou"
+   },
+   "6842": {
+    "genre": false,
+    "tagged": false,
+    "title": "Oyoge ya Oyoge"
+   },
+   "7054": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kaichou wa Maid-sama!"
+   },
+   "7498": {
+    "genre": false,
+    "tagged": false,
+    "title": "Doubutsu Olympic Taikai"
+   },
+   "7501": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kintarou Taiiku Nikki"
+   },
+   "7655": {
+    "genre": false,
+    "tagged": false,
+    "title": "Major S6"
+   },
+   "8423": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ookiku Furikabutte: Natsu no Scorebook"
+   },
+   "9989": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai."
+   }
+  },
+  "Yuri": {
+   "10110": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mayo Chiki!"
+   },
+   "10360": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kinniku Banzuke: Kongou-kun no Daibouken!"
+   },
+   "10800": {
+    "genre": false,
+    "tagged": false,
+    "title": "Chihayafuru"
+   },
+   "10886": {
+    "genre": false,
+    "tagged": false,
+    "title": "Nurarihyon no Mago: Gekitou Dai Futsal Taikai! Nuragumi W Cup!!"
+   },
+   "11061": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hunter x Hunter (2011)"
+   },
+   "11111": {
+    "genre": false,
+    "tagged": false,
+    "title": "Another"
+   },
+   "11355": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kono Danshi, Uchuujin to Tatakaemasu."
+   },
+   "11689": {
+    "genre": false,
+    "tagged": false,
+    "title": "CCW: Crazy Clay Wrestling"
+   },
+   "11763": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sekai de Ichiban Tsuyoku Naritai!"
+   },
+   "11771": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kuroko no Basket"
+   },
+   "1185": {
+    "genre": false,
+    "tagged": false,
+    "title": "Battle Athletess Daiundoukai"
+   },
+   "1186": {
+    "genre": false,
+    "tagged": false,
+    "title": "Battle Athletess Daiundoukai (TV)"
+   },
+   "1210": {
+    "genre": false,
+    "tagged": false,
+    "title": "NHK ni Youkoso!"
+   },
+   "12531": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sakamichi no Apollon"
+   },
+   "135": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hikaru no Go"
+   },
+   "1351": {
+    "genre": false,
+    "tagged": false,
+    "title": "Angel Cop"
+   },
+   "1409": {
+    "genre": false,
+    "tagged": false,
+    "title": "IGPX: Immortal Grand Prix"
+   },
+   "14397": {
+    "genre": false,
+    "tagged": false,
+    "title": "Chihayafuru 2"
+   },
+   "14741": {
+    "genre": false,
+    "tagged": false,
+    "title": "Chuunibyou demo Koi ga Shitai!"
+   },
+   "14753": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hori-san to Miyamura-kun"
+   },
+   "14813": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yahari Ore no Seishun Love Comedy wa Machigatteiru."
+   },
+   "15125": {
+    "genre": false,
+    "tagged": false,
+    "title": "Teekyuu"
+   },
+   "15439": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kono Danshi, Ningyo Hiroimashita."
+   },
+   "15487": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kuroko no Basket NG-shuu"
+   },
+   "1596": {
+    "genre": false,
+    "tagged": false,
+    "title": "Arcade Gamer Fubuki"
+   },
+   "15977": {
+    "genre": false,
+    "tagged": false,
+    "title": "Winner"
+   },
+   "16149": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kick-Heart"
+   },
+   "1639": {
+    "genre": false,
+    "tagged": false,
+    "title": "Boku no Pico"
+   },
+   "16572": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dokgotak: Taeyang-eul Hyanghae Deonjyeola"
+   },
+   "1689": {
+    "genre": false,
+    "tagged": false,
+    "title": "Byousoku 5 Centimeter"
+   },
+   "16916": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kuroko no Basket: Tip Off"
+   },
+   "17819": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kyoto Animation: Suiei-hen"
+   },
+   "18179": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yowamushi Pedal"
+   },
+   "1842": {
+    "genre": false,
+    "tagged": false,
+    "title": "Major S3"
+   },
+   "18443": {
+    "genre": false,
+    "tagged": false,
+    "title": "Field ni Soyogu Kaze"
+   },
+   "18507": {
+    "genre": false,
+    "tagged": false,
+    "title": "Free!"
+   },
+   "1859": {
+    "genre": false,
+    "tagged": false,
+    "title": "Grappler Baki"
+   },
+   "18745": {
+    "genre": false,
+    "tagged": false,
+    "title": "Chihayafuru 2: Waga Miyo ni Furu Nagame Shima ni"
+   },
+   "199": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sen to Chihiro no Kamikakushi"
+   },
+   "20159": {
+    "genre": false,
+    "tagged": false,
+    "title": "Pokemon: The Origin"
+   },
+   "2034": {
+    "genre": false,
+    "tagged": false,
+    "title": "Lovely★Complex"
+   },
+   "20583": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!!"
+   },
+   "21009": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sekai de Ichiban Tsuyoku Naritai! Specials"
+   },
+   "21105": {
+    "genre": false,
+    "tagged": false,
+    "title": "Love Stage!!"
+   },
+   "21325": {
+    "genre": false,
+    "tagged": false,
+    "title": "Pupipo!"
+   },
+   "2159": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ookiku Furikabutte"
+   },
+   "2183": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ayane-chan High Kick!"
+   },
+   "22135": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ping Pong the Animation"
+   },
+   "22205": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: Be Blues! Ao ni Nare"
+   },
+   "22265": {
+    "genre": false,
+    "tagged": false,
+    "title": "Free! Eternal Summer"
+   },
+   "2236": {
+    "genre": false,
+    "tagged": false,
+    "title": "Toki wo Kakeru Shoujo"
+   },
+   "22535": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kiseijuu: Sei no Kakuritsu"
+   },
+   "22605": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kerokero Keroppi no Ganbare! Keroppees"
+   },
+   "22609": {
+    "genre": false,
+    "tagged": false,
+    "title": "Patty & Jimmy no Kimikoso Superstar"
+   },
+   "23273": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shigatsu wa Kimi no Uso"
+   },
+   "23283": {
+    "genre": false,
+    "tagged": false,
+    "title": "Zankyou no Terror"
+   },
+   "23441": {
+    "genre": false,
+    "tagged": false,
+    "title": "Love Stage!!: Chotto ja Nakutte"
+   },
+   "23759": {
+    "genre": false,
+    "tagged": false,
+    "title": "Oira no Ski"
+   },
+   "24237": {
+    "genre": false,
+    "tagged": false,
+    "title": "Surprise 4 U."
+   },
+   "24277": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yowamushi Pedal: Grande Road"
+   },
+   "25303": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Lev Genzan!"
+   },
+   "26213": {
+    "genre": false,
+    "tagged": false,
+    "title": "Free! Eternal Summer: Kindan no All Hard!"
+   },
+   "27561": {
+    "genre": false,
+    "tagged": false,
+    "title": "J League wo 100-bai Tanoshiku Miru Houhou!!"
+   },
+   "27989": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hibike! Euphonium"
+   },
+   "28035": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kitsune no Home Run Ou"
+   },
+   "28171": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma"
+   },
+   "28223": {
+    "genre": false,
+    "tagged": false,
+    "title": "Death Parade"
+   },
+   "288": {
+    "genre": false,
+    "tagged": false,
+    "title": "Bakuten Shoot Beyblade"
+   },
+   "28851": {
+    "genre": false,
+    "tagged": false,
+    "title": "Koe no Katachi"
+   },
+   "28891": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Second Season"
+   },
+   "29073": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tottori U-turn"
+   },
+   "29501": {
+    "genre": false,
+    "tagged": false,
+    "title": "Neko no Sakusen"
+   },
+   "2959": {
+    "genre": true,
+    "tagged": true,
+    "title": "Utsukushiki Sei no Dendoushi Reirei"
+   },
+   "2966": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ookami to Koushinryou"
+   },
+   "29755": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Movie 1: Owari to Hajimari"
+   },
+   "29803": {
+    "genre": false,
+    "tagged": false,
+    "title": "Overlord"
+   },
+   "30015": {
+    "genre": false,
+    "tagged": false,
+    "title": "ReLIFE"
+   },
+   "30346": {
+    "genre": false,
+    "tagged": false,
+    "title": "Doukyuusei"
+   },
+   "30364": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Movie 2: Shousha to Haisha"
+   },
+   "30831": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kono Subarashii Sekai ni Shukufuku wo!"
+   },
+   "31177": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yakyuubu Aruaru"
+   },
+   "31327": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma OVA"
+   },
+   "31404": {
+    "genre": false,
+    "tagged": false,
+    "title": "Netoge no Yome wa Onnanoko ja Nai to Omotta?"
+   },
+   "31465": {
+    "genre": false,
+    "tagged": false,
+    "title": "Pichiko Dakyuubu USA-hen"
+   },
+   "31693": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ashita Tenki ni Naare Omake"
+   },
+   "31942": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shooting Hero"
+   },
+   "32182": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mob Psycho 100"
+   },
+   "3226": {
+    "genre": false,
+    "tagged": false,
+    "title": "Major S4"
+   },
+   "32281": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimi no Na wa."
+   },
+   "32282": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma: Ni no Sara"
+   },
+   "32324": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: Major 2nd"
+   },
+   "32483": {
+    "genre": false,
+    "tagged": false,
+    "title": "Cheer Danshi!!"
+   },
+   "32831": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hungry to Win"
+   },
+   "32935": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Karasuno Koukou vs. Shiratorizawa Gakuen Koukou"
+   },
+   "32947": {
+    "genre": false,
+    "tagged": false,
+    "title": "Battery"
+   },
+   "32995": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yuri!!! on Ice"
+   },
+   "33283": {
+    "genre": false,
+    "tagged": false,
+    "title": "Nude Batter Tetsuo"
+   },
+   "33352": {
+    "genre": false,
+    "tagged": false,
+    "title": "Violet Evergarden"
+   },
+   "33487": {
+    "genre": false,
+    "tagged": false,
+    "title": "Masamune-kun no Revenge"
+   },
+   "33533": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tokyo Onlypic"
+   },
+   "33543": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tanahashi Hiroshi X Mameshiba Pro Wrestling"
+   },
+   "33544": {
+    "genre": false,
+    "tagged": false,
+    "title": "InaDan Movie x Mameshiba Collab CM"
+   },
+   "33654": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hitorijime My Hero"
+   },
+   "33798": {
+    "genre": false,
+    "tagged": false,
+    "title": "Cheer Danshi!! Recap"
+   },
+   "34239": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mutsugo to Ouma no Monogatari"
+   },
+   "34280": {
+    "genre": false,
+    "tagged": false,
+    "title": "Gamers!"
+   },
+   "34382": {
+    "genre": true,
+    "tagged": true,
+    "title": "Citrus"
+   },
+   "34403": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hajimete no Gal"
+   },
+   "34443": {
+    "genre": false,
+    "tagged": false,
+    "title": "Baki"
+   },
+   "34453": {
+    "genre": false,
+    "tagged": false,
+    "title": "Uma Musume: Pretty Derby PV"
+   },
+   "34480": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma: Ni no Sara OVA"
+   },
+   "34548": {
+    "genre": false,
+    "tagged": false,
+    "title": "Cheer Danshi!! Specials"
+   },
+   "34599": {
+    "genre": false,
+    "tagged": false,
+    "title": "Made in Abyss"
+   },
+   "34659": {
+    "genre": false,
+    "tagged": false,
+    "title": "Otokonoko ♂ Delivery"
+   },
+   "34822": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tsuki ga Kirei"
+   },
+   "35073": {
+    "genre": false,
+    "tagged": false,
+    "title": "Overlord II"
+   },
+   "35110": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Movie 3: Sainou to Sense"
+   },
+   "35111": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Movie 4: Concept no Tatakai"
+   },
+   "35321": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Tokushuu! Haru-kou Volley ni Kaketa Seishun"
+   },
+   "35327": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hiyoko no Basket Movie: Last Game 0401"
+   },
+   "35382": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yuri!!! on Ice: Yuri Plisetsky GPF in Barcelona EX - Welcome to The Madness"
+   },
+   "35466": {
+    "genre": false,
+    "tagged": false,
+    "title": "ReLIFE: Kanketsu-hen"
+   },
+   "35507": {
+    "genre": false,
+    "tagged": false,
+    "title": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e"
+   },
+   "35528": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tteodori Kkachi"
+   },
+   "35529": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kkachi ae Nalgae"
+   },
+   "35602": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tsuki ga Kirei: Michinori"
+   },
+   "35639": {
+    "genre": false,
+    "tagged": false,
+    "title": "Just Because!"
+   },
+   "35788": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma: San no Sara"
+   },
+   "35790": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tate no Yuusha no Nariagari"
+   },
+   "35806": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! vs. \"Akaten\""
+   },
+   "35860": {
+    "genre": false,
+    "tagged": false,
+    "title": "Karakai Jouzu no Takagi-san"
+   },
+   "359": {
+    "genre": false,
+    "tagged": false,
+    "title": "I'll/CKBC"
+   },
+   "35912": {
+    "genre": false,
+    "tagged": false,
+    "title": "Qingwa Wangguo"
+   },
+   "36038": {
+    "genre": false,
+    "tagged": false,
+    "title": "Net-juu no Susume"
+   },
+   "36062": {
+    "genre": false,
+    "tagged": false,
+    "title": "Soccer"
+   },
+   "36098": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimi no Suizou wo Tabetai"
+   },
+   "36119": {
+    "genre": false,
+    "tagged": false,
+    "title": "Uma no Friends"
+   },
+   "36214": {
+    "genre": true,
+    "tagged": true,
+    "title": "Asagao to Kase-san."
+   },
+   "36297": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hachigatsu no Cinderella Nine PV"
+   },
+   "36539": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tsuki ga Kirei Special"
+   },
+   "36653": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tsurune: Kazemai Koukou Kyuudou-bu"
+   },
+   "36704": {
+    "genre": false,
+    "tagged": false,
+    "title": "Free! Dive to the Future"
+   },
+   "36793": {
+    "genre": false,
+    "tagged": false,
+    "title": "3D Kanojo: Real Girl"
+   },
+   "36862": {
+    "genre": false,
+    "tagged": false,
+    "title": "Made in Abyss Movie 3: Fukaki Tamashii no Reimei"
+   },
+   "36949": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma: San no Sara - Tootsuki Ressha-hen"
+   },
+   "36962": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shokugeki no Souma: San no Sara - Kyokuseiryou no Erina"
+   },
+   "37259": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hanebado!"
+   },
+   "37358": {
+    "genre": false,
+    "tagged": false,
+    "title": "Boat Race Marugame Image Talent Mimika"
+   },
+   "37379": {
+    "genre": false,
+    "tagged": false,
+    "title": "Chihayafuru 3"
+   },
+   "37407": {
+    "genre": false,
+    "tagged": false,
+    "title": "Penguin Highway"
+   },
+   "37448": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ladyspo"
+   },
+   "37621": {
+    "genre": false,
+    "tagged": false,
+    "title": "Karakai Jouzu no Takagi-san: Water Slide"
+   },
+   "37675": {
+    "genre": false,
+    "tagged": false,
+    "title": "Overlord III"
+   },
+   "37775": {
+    "genre": false,
+    "tagged": false,
+    "title": "Slide"
+   },
+   "37779": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yakusoku no Neverland"
+   },
+   "37786": {
+    "genre": true,
+    "tagged": true,
+    "title": "Yagate Kimi ni Naru"
+   },
+   "37806": {
+    "genre": false,
+    "tagged": false,
+    "title": "Gunjou no Magmell"
+   },
+   "37965": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kaze ga Tsuyoku Fuiteiru"
+   },
+   "37972": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hoshiai no Sora"
+   },
+   "37982": {
+    "genre": false,
+    "tagged": false,
+    "title": "Domestic na Kanojo"
+   },
+   "37999": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen"
+   },
+   "38098": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mix: Meisei Story"
+   },
+   "38217": {
+    "genre": false,
+    "tagged": false,
+    "title": "Wei, Kanjian Erduo La!"
+   },
+   "38397": {
+    "genre": false,
+    "tagged": false,
+    "title": "Nande Koko ni Sensei ga!?"
+   },
+   "38529": {
+    "genre": false,
+    "tagged": false,
+    "title": "Rifle Is Beautiful"
+   },
+   "38554": {
+    "genre": false,
+    "tagged": false,
+    "title": "Aoku Tsuzuku Pass"
+   },
+   "38691": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dr. Stone"
+   },
+   "38753": {
+    "genre": false,
+    "tagged": false,
+    "title": "Araburu Kisetsu no Otome-domo yo."
+   },
+   "3887": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ookiku Furikabutte: Kihon no Kihon"
+   },
+   "38883": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! To the Top"
+   },
+   "38921": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tsurune: Kazemai Koukou Kyuudou-bu - Yabai"
+   },
+   "38992": {
+    "genre": false,
+    "tagged": false,
+    "title": "Rikei ga Koi ni Ochita no de Shoumei shitemita."
+   },
+   "38993": {
+    "genre": false,
+    "tagged": false,
+    "title": "Karakai Jouzu no Takagi-san 2"
+   },
+   "390": {
+    "genre": false,
+    "tagged": false,
+    "title": "Suzuka"
+   },
+   "39014": {
+    "genre": false,
+    "tagged": false,
+    "title": "Free! Movie 3: Road to the World - Yume"
+   },
+   "39326": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kawaikereba Hentai demo Suki ni Natte Kuremasu ka?"
+   },
+   "39380": {
+    "genre": false,
+    "tagged": false,
+    "title": "Wei, Kanjian Erduo La! 2"
+   },
+   "39498": {
+    "genre": false,
+    "tagged": false,
+    "title": "Asobuild Concept Video"
+   },
+   "39533": {
+    "genre": false,
+    "tagged": false,
+    "title": "Given"
+   },
+   "39535": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mushoku Tensei: Isekai Ittara Honki Dasu"
+   },
+   "39545": {
+    "genre": true,
+    "tagged": true,
+    "title": "Fragtime"
+   },
+   "39566": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ooi no Teiou"
+   },
+   "39761": {
+    "genre": false,
+    "tagged": false,
+    "title": "Saezuru Tori wa Habatakanai: The Clouds Gather"
+   },
+   "39790": {
+    "genre": true,
+    "tagged": true,
+    "title": "Adachi to Shimamura"
+   },
+   "39966": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tamayomi"
+   },
+   "40128": {
+    "genre": false,
+    "tagged": false,
+    "title": "Arte"
+   },
+   "40155": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tokyo 2020 Olympics CMs"
+   },
+   "40262": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Riku vs. Kuu"
+   },
+   "40349": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: All-Star Total Appearance"
+   },
+   "40350": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: Ganba! Fly High"
+   },
+   "40372": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! (OVA)"
+   },
+   "40410": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ring no Seraph"
+   },
+   "40421": {
+    "genre": false,
+    "tagged": false,
+    "title": "Given Movie 1"
+   },
+   "40491": {
+    "genre": false,
+    "tagged": false,
+    "title": "Gwahoheub"
+   },
+   "40530": {
+    "genre": false,
+    "tagged": false,
+    "title": "Jaku-Chara Tomozaki-kun"
+   },
+   "40591": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kaguya-sama wa Kokurasetai? Tensai-tachi no Renai Zunousen"
+   },
+   "40606": {
+    "genre": false,
+    "tagged": false,
+    "title": "Captain Tsubasa (2018) Special"
+   },
+   "40615": {
+    "genre": false,
+    "tagged": false,
+    "title": "Umibe no Étranger"
+   },
+   "40646": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yes ka No ka Hanbun ka"
+   },
+   "40679": {
+    "genre": false,
+    "tagged": false,
+    "title": "2.43: Seiin Koukou Danshi Volley-bu"
+   },
+   "40694": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dosukoi!! Tarou"
+   },
+   "40769": {
+    "genre": false,
+    "tagged": false,
+    "title": "Rifle Is Beautiful: Zenkoku Taikai Is Mokuzen"
+   },
+   "40776": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! To the Top Part 2"
+   },
+   "40786": {
+    "genre": false,
+    "tagged": false,
+    "title": "Skate-Leading☆Stars"
+   },
+   "40832": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mukashi Keibanashi"
+   },
+   "40839": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kanojo, Okarishimasu"
+   },
+   "40845": {
+    "genre": false,
+    "tagged": false,
+    "title": "Marudase Kintarou"
+   },
+   "40852": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dr. Stone: Stone Wars"
+   },
+   "40904": {
+    "genre": false,
+    "tagged": false,
+    "title": "Bokutachi no Remake"
+   },
+   "41084": {
+    "genre": false,
+    "tagged": false,
+    "title": "Made in Abyss: Retsujitsu no Ougonkyou"
+   },
+   "41105": {
+    "genre": false,
+    "tagged": false,
+    "title": "Chihayafuru 3: Ima Hitotabi no"
+   },
+   "41111": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dennou Senshi Dokan-kun: Champ Dokan"
+   },
+   "41226": {
+    "genre": false,
+    "tagged": false,
+    "title": "Uzaki-chan wa Asobitai!"
+   },
+   "41298": {
+    "genre": false,
+    "tagged": false,
+    "title": "Go for 2020"
+   },
+   "41389": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tonikaku Kawaii"
+   },
+   "41466": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kyojinzoku no Hanayome"
+   },
+   "41710": {
+    "genre": false,
+    "tagged": false,
+    "title": "Genjitsu Shugi Yuusha no Oukoku Saikenki"
+   },
+   "41951": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mukashi Keibanashi 2nd Season"
+   },
+   "4224": {
+    "genre": false,
+    "tagged": false,
+    "title": "Toradora!"
+   },
+   "42245": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tiger Mask Pilot Film"
+   },
+   "42855": {
+    "genre": false,
+    "tagged": false,
+    "title": "Fudanshi Shoukan: Isekai de Shinjuu ni Hameraremashita"
+   },
+   "42897": {
+    "genre": false,
+    "tagged": false,
+    "title": "Horimiya"
+   },
+   "431": {
+    "genre": false,
+    "tagged": false,
+    "title": "Howl no Ugoku Shiro"
+   },
+   "43412": {
+    "genre": false,
+    "tagged": false,
+    "title": "Qiguai de Qiusai"
+   },
+   "43417": {
+    "genre": false,
+    "tagged": false,
+    "title": "Pocari Sweat Run Carnival 2019"
+   },
+   "43969": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kanojo mo Kanojo"
+   },
+   "44055": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sasaki to Miyano"
+   },
+   "44074": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shiguang Dailiren"
+   },
+   "44274": {
+    "genre": false,
+    "tagged": false,
+    "title": "Puraore! Pride of Orange"
+   },
+   "4440": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sugata Sanshirou"
+   },
+   "44712": {
+    "genre": false,
+    "tagged": false,
+    "title": "Qiudao"
+   },
+   "44744": {
+    "genre": false,
+    "tagged": false,
+    "title": "Duobiao"
+   },
+   "44931": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tonikaku Kawaii: SNS"
+   },
+   "45055": {
+    "genre": false,
+    "tagged": false,
+    "title": "Taishou Otome Otogibanashi"
+   },
+   "45079": {
+    "genre": false,
+    "tagged": false,
+    "title": "Gui Tu Da Zuozhan"
+   },
+   "45576": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mushoku Tensei: Isekai Ittara Honki Dasu Part 2"
+   },
+   "45585": {
+    "genre": false,
+    "tagged": false,
+    "title": "2.43 Mini Anime: Volleyball Kouza"
+   },
+   "45598": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tonikaku Kawaii: Kaisou"
+   },
+   "45604": {
+    "genre": false,
+    "tagged": false,
+    "title": "Jaku-Chara Tomozaki-kun Specials"
+   },
+   "46478": {
+    "genre": false,
+    "tagged": false,
+    "title": "Jisu Shaonian"
+   },
+   "47104": {
+    "genre": false,
+    "tagged": false,
+    "title": "Jisu Liu Kong Qiu"
+   },
+   "47591": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kuro Gal ni Natta kara Shinyuu to shitemita."
+   },
+   "48406": {
+    "genre": false,
+    "tagged": false,
+    "title": "Re-Main"
+   },
+   "4866": {
+    "genre": false,
+    "tagged": false,
+    "title": "Pico x CoCo x Chico"
+   },
+   "48736": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sono Bisque Doll wa Koi wo Suru"
+   },
+   "48895": {
+    "genre": false,
+    "tagged": false,
+    "title": "Overlord IV"
+   },
+   "49052": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ao Ashi"
+   },
+   "49053": {
+    "genre": false,
+    "tagged": false,
+    "title": "Given: Uragawa no Sonzai"
+   },
+   "49059": {
+    "genre": false,
+    "tagged": false,
+    "title": "Unbelievable Space Love"
+   },
+   "49200": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shiguang Dailiren Fanwai Pian: Biwu Zhaoqin"
+   },
+   "49202": {
+    "genre": false,
+    "tagged": false,
+    "title": "Semantic Error"
+   },
+   "49258": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mori no Yakyuudan"
+   },
+   "49303": {
+    "genre": false,
+    "tagged": false,
+    "title": "Alice to Therese no Maboroshi Koujou"
+   },
+   "49430": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mignon"
+   },
+   "49460": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mori no Kuma-san, Toumin-chuu."
+   },
+   "49470": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mamahaha no Tsurego ga Motokano datta"
+   },
+   "49581": {
+    "genre": false,
+    "tagged": false,
+    "title": "Natsu ga Hajimaru."
+   },
+   "49596": {
+    "genre": false,
+    "tagged": false,
+    "title": "Blue Lock"
+   },
+   "49721": {
+    "genre": false,
+    "tagged": false,
+    "title": "Karakai Jouzu no Takagi-san 3"
+   },
+   "49722": {
+    "genre": false,
+    "tagged": false,
+    "title": "Karakai Jouzu no Takagi-san Movie"
+   },
+   "49909": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kotarou wa Hitorigurashi"
+   },
+   "49969": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tribe Nine"
+   },
+   "49975": {
+    "genre": false,
+    "tagged": false,
+    "title": "Heroes"
+   },
+   "50183": {
+    "genre": false,
+    "tagged": false,
+    "title": "Blue Giant"
+   },
+   "50185": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ryman's Club"
+   },
+   "50209": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sorairo Utility"
+   },
+   "5028": {
+    "genre": false,
+    "tagged": false,
+    "title": "Major S5"
+   },
+   "5029": {
+    "genre": false,
+    "tagged": false,
+    "title": "Major Movie: Yuujou no Winning Shot"
+   },
+   "50316": {
+    "genre": false,
+    "tagged": false,
+    "title": "Nadame Sukashi Negotiation"
+   },
+   "50379": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shoot! Goal to the Future"
+   },
+   "5040": {
+    "genre": false,
+    "tagged": false,
+    "title": "One Outs"
+   },
+   "50425": {
+    "genre": false,
+    "tagged": false,
+    "title": "Fuufu Ijou, Koibito Miman."
+   },
+   "50612": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dr. Stone: Ryuusui"
+   },
+   "50672": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sasaki to Miyano: Koi ni Kizuku Mae no Chotto Shita Hanashi."
+   },
+   "50796": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimi wa Houkago Insomnia"
+   },
+   "5085": {
+    "genre": false,
+    "tagged": false,
+    "title": "Nakedyouth"
+   },
+   "51179": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mushoku Tensei II: Isekai Ittara Honki Dasu"
+   },
+   "51403": {
+    "genre": false,
+    "tagged": false,
+    "title": "Renai Flops"
+   },
+   "51440": {
+    "genre": false,
+    "tagged": false,
+    "title": "Sasaki to Miyano Movie: Sotsugyou-hen"
+   },
+   "51482": {
+    "genre": false,
+    "tagged": false,
+    "title": "Generic Riot!!"
+   },
+   "51533": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tonikaku Kawaii: Seifuku"
+   },
+   "51552": {
+    "genre": false,
+    "tagged": false,
+    "title": "Watashi no Shiawase na Kekkon"
+   },
+   "51877": {
+    "genre": false,
+    "tagged": false,
+    "title": "Wo Men de Dong Ao"
+   },
+   "52173": {
+    "genre": false,
+    "tagged": false,
+    "title": "Koori Zokusei Danshi to Cool na Douryou Joshi"
+   },
+   "52211": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mashle"
+   },
+   "52299": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ore dake Level Up na Ken"
+   },
+   "52305": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tomo-chan wa Onnanoko!"
+   },
+   "52578": {
+    "genre": false,
+    "tagged": false,
+    "title": "Boku no Kokoro no Yabai Yatsu"
+   },
+   "52615": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: LOVe"
+   },
+   "52616": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: Major"
+   },
+   "52618": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: H2"
+   },
+   "52622": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: Fantasista"
+   },
+   "52640": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: Dan Doh!!"
+   },
+   "52641": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shounen Sunday CM: Dan Doh!! Xi"
+   },
+   "52742": {
+    "genre": false,
+    "tagged": false,
+    "title": "Haikyuu!! Movie: Gomisuteba no Kessen"
+   },
+   "52753": {
+    "genre": false,
+    "tagged": false,
+    "title": "Faqiu Xian"
+   },
+   "52771": {
+    "genre": false,
+    "tagged": false,
+    "title": "Benghuai 3rd: Gainian Donghua Duanpian - Dong Zhi Jiyi"
+   },
+   "52917": {
+    "genre": false,
+    "tagged": false,
+    "title": "Fubiao"
+   },
+   "53126": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yamada-kun to Lv999 no Koi wo Suru"
+   },
+   "53379": {
+    "genre": false,
+    "tagged": false,
+    "title": "Uchi no Kaisha no Chiisai Senpai no Hanashi"
+   },
+   "53670": {
+    "genre": false,
+    "tagged": false,
+    "title": "Blue Archive: Beautiful Day Dreamer"
+   },
+   "53749": {
+    "genre": false,
+    "tagged": false,
+    "title": "Bokutachi no American Football"
+   },
+   "5391": {
+    "genre": false,
+    "tagged": false,
+    "title": "Pico to Chico"
+   },
+   "53923": {
+    "genre": false,
+    "tagged": false,
+    "title": "W Hai feat. Yasunao Yoshida"
+   },
+   "54004": {
+    "genre": false,
+    "tagged": false,
+    "title": "J Sports ID (Masanobu Hiraoka)"
+   },
+   "54119": {
+    "genre": false,
+    "tagged": false,
+    "title": "Fighting 32nd Olympic"
+   },
+   "54275": {
+    "genre": false,
+    "tagged": false,
+    "title": "Temple"
+   },
+   "54352": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kyou, Watashi no Monogatari ga Hashirimasu."
+   },
+   "54547": {
+    "genre": false,
+    "tagged": false,
+    "title": "FIFA"
+   },
+   "54692": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shitasaki kara Koi"
+   },
+   "54714": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimi no Koto ga Daidaidaidaidaisuki na 100-nin no Kanojo"
+   },
+   "54744": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san"
+   },
+   "54792": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mask Danshi wa Koishitakunai noni"
+   },
+   "54838": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ugoku Tabi, Suzushii."
+   },
+   "54865": {
+    "genre": false,
+    "tagged": false,
+    "title": "Blue Lock vs. U-20 Japan"
+   },
+   "54866": {
+    "genre": false,
+    "tagged": false,
+    "title": "Blue Lock: Episode Nagi"
+   },
+   "54928": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tsunotsuno Taisou"
+   },
+   "55194": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ooi! Tonbo"
+   },
+   "553": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yami no Matsuei"
+   },
+   "55318": {
+    "genre": false,
+    "tagged": false,
+    "title": "Medalist"
+   },
+   "55319": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kyou, Watashi no Monogatari ga Hashirimasu.: Another Side-hen"
+   },
+   "55531": {
+    "genre": false,
+    "tagged": false,
+    "title": "Bingxue Zhi Yue"
+   },
+   "55690": {
+    "genre": false,
+    "tagged": false,
+    "title": "Boku no Kokoro no Yabai Yatsu 2nd Season"
+   },
+   "558": {
+    "genre": false,
+    "tagged": false,
+    "title": "Major S2"
+   },
+   "55813": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mashle: Shinkakusha Kouho Senbatsu Shiken-hen"
+   },
+   "55818": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mushoku Tensei II: Isekai Ittara Honki Dasu - Shugo Jutsushi Fitz"
+   },
+   "55844": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tasogare Out Focus"
+   },
+   "55866": {
+    "genre": false,
+    "tagged": false,
+    "title": "Yubisaki to Renren"
+   },
+   "55888": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2"
+   },
+   "5589": {
+    "genre": false,
+    "tagged": false,
+    "title": "Offside Girl"
+   },
+   "55973": {
+    "genre": false,
+    "tagged": false,
+    "title": "30-sai made Doutei dato Mahoutsukai ni Nareru Rashii"
+   },
+   "56070": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tousan no Sebangou"
+   },
+   "56106": {
+    "genre": false,
+    "tagged": false,
+    "title": "Bear Bear Bear Kuma Punch!! Daiundoukai-hen"
+   },
+   "56146": {
+    "genre": false,
+    "tagged": false,
+    "title": "Good Night World"
+   },
+   "56402": {
+    "genre": false,
+    "tagged": false,
+    "title": "Gwahoheub Special"
+   },
+   "56451": {
+    "genre": false,
+    "tagged": false,
+    "title": "Nareai Serve"
+   },
+   "56734": {
+    "genre": false,
+    "tagged": false,
+    "title": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta"
+   },
+   "5674": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ashita no Yukinojou"
+   },
+   "57099": {
+    "genre": false,
+    "tagged": false,
+    "title": "Na Nare Hana Nare"
+   },
+   "57181": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ao no Hako"
+   },
+   "57487": {
+    "genre": false,
+    "tagged": false,
+    "title": "Rising Impact"
+   },
+   "578": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hotaru no Haka"
+   },
+   "57979": {
+    "genre": false,
+    "tagged": false,
+    "title": "Eyeshield 21: 21st Anniversary PV"
+   },
+   "5812": {
+    "genre": false,
+    "tagged": false,
+    "title": "Doubutsu Sumo Taikai"
+   },
+   "58125": {
+    "genre": false,
+    "tagged": false,
+    "title": "Look Back"
+   },
+   "5814": {
+    "genre": false,
+    "tagged": false,
+    "title": "Dankichi-jima no Olympic Taikai"
+   },
+   "58224": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ore dake Level Up na Ken: How to Get Stronger"
+   },
+   "5826": {
+    "genre": false,
+    "tagged": false,
+    "title": "Oira no Yakyuu"
+   },
+   "58344": {
+    "genre": false,
+    "tagged": false,
+    "title": "11-piki no Neko Marathon Taikai"
+   },
+   "58490": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shen Zhi Yi Jiao"
+   },
+   "58567": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ore dake Level Up na Ken Season 2: Arise from the Shadow"
+   },
+   "5872": {
+    "genre": false,
+    "tagged": false,
+    "title": "Doubutsu Mura no Sports Day"
+   },
+   "58796": {
+    "genre": false,
+    "tagged": false,
+    "title": "Swing!! PV"
+   },
+   "58886": {
+    "genre": false,
+    "tagged": false,
+    "title": "Darwin Jihen"
+   },
+   "58913": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hikaru ga Shinda Natsu"
+   },
+   "58919": {
+    "genre": false,
+    "tagged": false,
+    "title": "Hyakuemu."
+   },
+   "58941": {
+    "genre": false,
+    "tagged": false,
+    "title": "Emerald no Wa"
+   },
+   "59036": {
+    "genre": false,
+    "tagged": false,
+    "title": "Shitasaki kara Koi 2nd Season"
+   },
+   "59192": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimetsu no Yaiba Movie 1: Mugenjou-hen - Akaza Sairai"
+   },
+   "59305": {
+    "genre": false,
+    "tagged": false,
+    "title": "Oh Pilseung Korea"
+   },
+   "5941": {
+    "genre": false,
+    "tagged": false,
+    "title": "Cross Game"
+   },
+   "59497": {
+    "genre": false,
+    "tagged": false,
+    "title": "Rising Impact Season 2"
+   },
+   "59500": {
+    "genre": false,
+    "tagged": false,
+    "title": "Butai ni Tatte"
+   },
+   "59845": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kaoru Hana wa Rin to Saku"
+   },
+   "60035": {
+    "genre": false,
+    "tagged": false,
+    "title": "Garbage Time PV"
+   },
+   "60091": {
+    "genre": false,
+    "tagged": false,
+    "title": "Taka no Tsume Gaiden \"Himitsu Kyuusha: Uma no Hizume\""
+   },
+   "60092": {
+    "genre": false,
+    "tagged": false,
+    "title": "Taka no Tsume Gaiden \"Himitsu Kyuusha: Uma no Hizume - Grand Prix\""
+   },
+   "60093": {
+    "genre": false,
+    "tagged": false,
+    "title": "Taka no Tsume Gaiden \"Himitsu Kyuusha: Uma no Hizume - Derby Conquest\""
+   },
+   "60371": {
+    "genre": false,
+    "tagged": false,
+    "title": "Seihantai na Kimi to Boku"
+   },
+   "60662": {
+    "genre": false,
+    "tagged": false,
+    "title": "Neko ni Naritai Tamagawa-kun"
+   },
+   "60775": {
+    "genre": false,
+    "tagged": false,
+    "title": "Blue Lock Additional Time"
+   },
+   "60782": {
+    "genre": false,
+    "tagged": false,
+    "title": "Itsuka no Watashi Yori"
+   },
+   "60969": {
+    "genre": false,
+    "tagged": false,
+    "title": "Taiyou yori mo Mabushii Hoshi"
+   },
+   "61146": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tamaranai no wa Koi nano ka"
+   },
+   "61179": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kimetsu no Yaiba x MLB"
+   },
+   "61267": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kinnikuman x Cup Noodles: Power Up shita Pro-hen"
+   },
+   "61335": {
+    "genre": false,
+    "tagged": false,
+    "title": "Medalist 2nd Season"
+   },
+   "61862": {
+    "genre": false,
+    "tagged": false,
+    "title": "Google Play de Chou Musou!? Tensei shitara Android User Datta."
+   },
+   "62290": {
+    "genre": false,
+    "tagged": false,
+    "title": "Tokyo Great Bears Opening Movie"
+   },
+   "62419": {
+    "genre": false,
+    "tagged": false,
+    "title": "Jebal Joyonghi Jom Hae!"
+   },
+   "62634": {
+    "genre": false,
+    "tagged": false,
+    "title": "Given: 10th Mix"
+   },
+   "627": {
+    "genre": false,
+    "tagged": false,
+    "title": "Major S1"
+   },
+   "63248": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ookii Onnanoko wa Suki desu ka?"
+   },
+   "634": {
+    "genre": false,
+    "tagged": false,
+    "title": "Koi Kaze"
+   },
+   "63982": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mask de Camelo"
+   },
+   "64047": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kira"
+   },
+   "6840": {
+    "genre": false,
+    "tagged": false,
+    "title": "Mabo no Daikyousou"
+   },
+   "6842": {
+    "genre": false,
+    "tagged": false,
+    "title": "Oyoge ya Oyoge"
+   },
+   "7054": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kaichou wa Maid-sama!"
+   },
+   "7498": {
+    "genre": false,
+    "tagged": false,
+    "title": "Doubutsu Olympic Taikai"
+   },
+   "7501": {
+    "genre": false,
+    "tagged": false,
+    "title": "Kintarou Taiiku Nikki"
+   },
+   "7655": {
+    "genre": false,
+    "tagged": false,
+    "title": "Major S6"
+   },
+   "8423": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ookiku Furikabutte: Natsu no Scorebook"
+   },
+   "9989": {
+    "genre": false,
+    "tagged": false,
+    "title": "Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai."
+   }
+  }
  }
 }
